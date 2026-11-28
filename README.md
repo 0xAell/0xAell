@@ -1,5 +1,3 @@
-I build independent games and worlds, tools for games I actually play, and bilingual lyric videos that carry songs across languages. Everything here is public: either live today or being built in the open with playable prototypes.
-
 ## [Nullmere Online](https://github.com/0xAell/Nullmere)
 
 <p align="center">
