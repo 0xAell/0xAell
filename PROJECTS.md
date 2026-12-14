@@ -1,93 +1,97 @@
-# Projects
+# Project index
 
-A complete public index of what I am building, maintaining, and archiving. Each entry lists its concrete purpose and current status; the linked live deployments and public repositories hold the source, architecture notes, and licensing records. Status notes reflect the material verified in December 2026.
+[← Ael’s profile](https://github.com/0xAell) · [Games](#games) · [Tervain editions](#tervain) · [Films and fiction](#films-and-fiction) · [Tools](#tools) · [Experiments](#experiments) · [Archive](#archive)
 
-[Profile](https://github.com/0xAell) · [Nullmere](#nullmere-online) · [Tervain](#tervain) · [Aeternum](#aeternum) · [Ashen Hallow](#ashen-hallow) · [Ante Motum](#ante-motum) · [Waypoint](#waypoint) · [Warpkeep](#warpkeep-halted) · [Farcaster](#farcaster-and-social-tools) · [Prototypes](#earlier-game-and-world-prototypes) · [Data & Charts](#market-and-onchain-data-tools) · [Research](#research-and-reference) · [Writing](#creative-work) · [Contact](#contact)
+## Games
 
-## Nullmere Online
+### [Nullmere Online](https://github.com/0xAell/Nullmere) · In development for Mac
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Nullmere](https://github.com/0xAell/Nullmere) | Native Apple silicon persistent multiplayer 4X strategy MMO built with Swift, Metal, an authoritative SpacetimeDB realm, procedural/recorded orchestral audio, and on-device Apple Intelligence commander counsel. [1080p60 Trailer](https://github.com/0xAell/Nullmere/releases/tag/trailer) · [nullmere.online](https://nullmere.online) | In active development |
+<p align="center">
+  <a href="https://github.com/0xAell/Nullmere/releases/tag/trailer"><img src="assets/nullmere/citadel-night.jpg" width="49%" alt="Nullmere’s citadel and lanterns at night. Watch the trailer."></a>
+  <a href="https://nullmere.online"><img src="assets/nullmere/moonlit-lake.jpg" width="49%" alt="Moonlight reflected in the lake. Visit Nullmere Online."></a>
+</p>
+
+Found a city beside the players who arrived with you. Together you can hold a mountain pass, raid a barrow or race to raise a Moonspire. The winning alliance names the Lord of the Mere.
+
+[Watch the trailer](https://github.com/0xAell/Nullmere/releases/tag/trailer) · [Visit Nullmere](https://nullmere.online) · [Swift, Metal and SpacetimeDB](https://github.com/0xAell/Nullmere)
+
+### [Ashen Hallow](https://github.com/0xAell/Ashen-Hallow) · Browser and offline
+
+A single-player fantasy autobattler. Study the opposing formation before spending your gold. From round eight, the eclipse burns both hearts. Share a challenge link to give a friend the same opening.
+
+[Play now](https://0xaell.github.io/Ashen-Hallow/) · [Try the Veteran Orc challenge](https://0xaell.github.io/Ashen-Hallow/#v1-ORC-veteran-413) · [Download the offline HTML](https://github.com/0xAell/Ashen-Hallow/releases/tag/v0.1.0)
+
+### [Ante Motum](https://github.com/0xAell/Ante-Motum) · Roblox project
+
+Stop moving to freeze your room at the Office of Hours. Each player controls their own clock. Every clerk rescued lights another window on the bus for everyone.
+
+[Game handbook](https://github.com/0xAell/Ante-Motum/blob/main/docs/handbook.md) · [Luau source](https://github.com/0xAell/Ante-Motum) · [Build checks](https://github.com/0xAell/Ante-Motum/actions/workflows/check.yml)
 
 ## Tervain
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Tervain](https://github.com/0xAell/Tervain) | Open-world fantasy RPG R&D case study and multi-model AI experimentation lab across playable `0.0.x` browser editions: a 32 × 24 km six-realm ship/sky-barge charter world (`0.0.5`), C#/.NET WebAssembly + Three.js strict 5e hex tactics and homesteading (`0.0.3`), a sea-turtle tidal voyage (`0.0.4`), 60 Hz action combat (`0.0.2`), and the WebGL2 isometric valley (`0.0.1`), paired with portable Custom-IP JSON/TypeScript schemas and a source-only Unreal Engine 5.9 C++ port seed. [Play `0.0.5`](https://0xaell.github.io/Tervain/v0.0.5/) · [Play `0.0.3`](https://0xaell.github.io/Tervain/v0.0.3/) · [Play `0.0.1`](https://0xaell.github.io/Tervain/) · [Case Study](https://github.com/0xAell/Tervain/blob/main/docs/production/case-study.md) | Playable `0.0.x` browser suite; in active development |
+Each link opens a different RPG prototype in your browser. Start with **The Sundered Accord** for travel or **The Witness Roads** for a village mystery.
 
-## Aeternum
+<p align="center">
+  <a href="https://0xaell.github.io/Tervain/v0.0.1191/"><img src="assets/tervain/sundered-accord-chart.jpg" width="50.3%" alt="Open The Sundered Accord, a voyage across six realms."></a>
+  <a href="https://0xaell.github.io/Tervain/v0.0.1190/"><img src="assets/tervain/westbank-golden-dusk.jpg" width="47.7%" alt="Open The Witness Roads at the river village of Westbank."></a>
+</p>
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Aeternum](https://github.com/0xAell/Aeternum) | Zero-dependency pure-Lua *World of Warcraft: Forever* map addon providing multi-floor dungeon maps, class/race/profession-aware boss tactics, filtered usable loot with equipped comparisons, party boss callouts, offline trainer catalogues, quest pins, and persistent minimap bearings. [CurseForge](https://www.curseforge.com/wow/addons/aeternum) | Live; in active development |
+| Play an edition | Where to start |
+| --- | --- |
+| [The Sundered Accord](https://0xaell.github.io/Tervain/v0.0.1191/)<br>`0.0.1191` | Check the timetable and catch a ship or sky barge to another realm. |
+| [The Witness Roads](https://0xaell.github.io/Tervain/v0.0.1190/)<br>`0.0.1190` | Help the carters repair a washed-out bridge and investigate a dispute over water. |
+| [The Wandering Isle](https://0xaell.github.io/Tervain/v0.0.1189/)<br>`0.0.1189` | Sail on the back of a giant turtle. Ring a bell to reveal the reefs. |
+| [Rillbank Commons](https://0xaell.github.io/Tervain/v0.0.1190/solo.html)<br>`0.0.1188` | Find Elin, take a commission and start building a caravan. |
+| [The Grey Strand](https://0xaell.github.io/Tervain/v0.0.1150/)<br>`0.0.1150` | Fight your way from the wreck to the grain road in real time. |
+| [Bellwether Vale](https://0xaell.github.io/Tervain/)<br>`0.0.1146` | Explore the original isometric valley and follow the villagers’ routines. |
 
-## Ashen Hallow
+[Source](https://github.com/0xAell/Tervain) · [Engineering case study](https://github.com/0xAell/Tervain/blob/main/docs/production/case-study.md) · [Search the version history](https://0xaell.github.io/Tervain/history/) · [Preview builds](https://github.com/0xAell/tervain-preview)
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Ashen Hallow](https://github.com/0xAell/Ashen-Hallow) | Single-player tactical fantasy autobattler in TypeScript with asymmetric Human and Orc warhosts, persistent unit experience, round economy and Oaths, rewindable battle telemetry, UTC Daily Vigil runs, shareable URL-hash challenge seeds, and a single-file offline HTML release. [Play in browser](https://0xaell.github.io/Ashen-Hallow/) · [v0.1.0 Release](https://github.com/0xAell/Ashen-Hallow/releases/tag/v0.1.0) | Live browser game & v0.1.0 standalone release |
+## Films and fiction
 
-## Ante Motum
+### [Waypoint](https://github.com/0xAell/Waypoint) · Bilingual lyric films
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Ante Motum](https://github.com/0xAell/Ante-Motum) | Time-coupled first-person roguelite shooter (*Office of Hours at 17:59*) built in pure Luau for Roblox: per-player time dilation, shared server evacuation onto the 18:02 bus, procedural `EditableMesh` weaponry, directional Carbon dual-shatter puzzles, deterministic 120 Hz frozen replay cinema, and an adaptive multi-department score. [CI Builds](https://github.com/0xAell/Ante-Motum/actions/workflows/check.yml) | Packaged `.rbxl` build; active repository |
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=QCS4topzxc8"><img src="assets/waypoint/little-sun-canyon.gif" width="39%" alt="Watch Little Sun by Settlers. A golden circle rises over a canyon."></a>
+  <a href="https://www.youtube.com/watch?v=_qtK3dAkF6c"><img src="assets/waypoint/sun-will-be-born-folio.gif" width="39%" alt="Watch The Sun Will Be Born by Green Apelsin. Wings unfold in gold ink."></a>
+</p>
 
-## Waypoint
+A translation lights up as its matching words are sung. You can follow the original and the translation at the same time, even when the languages put the words in a different order.
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Waypoint](https://github.com/0xAell/Waypoint) | Songs carried across languages: a schema-generated public catalog of word-timed bilingual lyric films pairing Russian, French, Spanish, Argentine Spanish, and Japanese songs with meaning-linked translations and bespoke procedural/illustrated motion visuals on [YouTube](https://www.youtube.com/@0xAell). | Published catalog; new editions added continuously |
+- [Солнышко · Little Sun](https://www.youtube.com/watch?v=QCS4topzxc8) by Settlers. Sunlight spreads across a canyon lake.
+- [Родится солнце · The Sun Will Be Born](https://www.youtube.com/watch?v=_qtK3dAkF6c) by Green Apelsin. A winged sun takes shape in gold ink.
+- [Кэцхен · Mountain Witches](https://www.youtube.com/watch?v=h-ahVVfUcnw) by Канцлер ГИ. Follow the Russian lyrics alongside the English translation.
 
-## Warpkeep (halted)
+[All films and credits](https://github.com/0xAell/Waypoint#catalog) · [Translation and timing](https://github.com/0xAell/Waypoint/blob/main/docs/how-its-made.md) · [YouTube](https://www.youtube.com/@0xAell)
 
-Development has halted; Nullmere is the successor. Repositories remain public as archives.
+### [Neodym](https://github.com/0xAell/Neodym) · Fantasy manuscript
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Warpkeep](https://github.com/0xAell/Warpkeep) | A persistent strategy world built around a personal keep. | Halted; archived |
-| [Warpkeep Live](https://github.com/0xAell/Warpkeep-Live) | Published alpha frontend and its licensing records. | Archived |
-| [Warpkeep Assets](https://github.com/0xAell/Warpkeep-Assets) | Visual source archive—buildings, characters, landscapes, identity, and sound—preserved under CC0 / recorded provenance terms. | Archived |
+In *The Ninth Candle*, chapel copyist Elsbet Vale discovers that a bailiff is erasing a widow’s marriage to take her land. Signing the false record could keep Elsbet’s own family safe.
 
-## Farcaster and social tools
+[Read chapter one, The Fair Copy](https://github.com/0xAell/Neodym/blob/main/book-one/manuscript/chapter-01-the-fair-copy.md) · [Browse the manuscript](https://github.com/0xAell/Neodym/tree/main/book-one/manuscript)
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Allthing](https://github.com/0xAell/Allthing) | Fast, independent Farcaster client on Snapchain and Hypersnap: read, cast, reply, schedule, and attach media. Rust + Leptos on Cloudflare Workers. | Halted; archived, hosted service shut down |
-| [SnapMeter](https://github.com/0xAell/SnapMeter) | Real-time dashboard of active Farcaster accounts across Snapchain and Hypersnap, with a collector and Cloudflare ingestion. | Halted; archived |
-| [Overlap](https://github.com/0xAell/Overlap) | People discovery through collaboration intent and explainable, deterministic matching. | Mini App prototype |
-| [Hypercast](https://github.com/0xAell/Hypercast) | Cast-history viewing through Hypersnap, with optional SpacetimeDB persistence. | Web prototype |
+## Tools
 
-## Earlier game and world prototypes
+- **[Aeternum](https://github.com/0xAell/Aeternum)** adds dungeon maps, character-specific boss tactics and trainer locations to *World of Warcraft: Forever*. [Download the Lua addon](https://github.com/0xAell/Aeternum/releases/latest) · [View a dungeon guide](assets/aeternum/forever-boss-guide.jpg)
+- **[Silver](https://github.com/0xAell/Silver)** builds charts from saved datasets. [Explore SLV/USDC candles](https://0xaell.github.io/Silver-terminal/) · [View weekly silver prices since 1999](https://0xaell.github.io/Silver-terminal/workbench/) · [Published files](https://github.com/0xAell/Silver-terminal)
+- **[PuppySwap](https://github.com/0xAell/PuppySwap)** is a DogeOS Chikyū testnet exchange with swaps, liquidity pools and voting. [Preview the interface](https://0xaell.github.io/PuppySwap/) · [Read the architecture notes](https://github.com/0xAell/PuppySwap/blob/main/docs/architecture.md)
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Mechabellum Prototype](https://github.com/0xAell/Mechabellum-prototype) | Positional autobattler experiment with upgrades, enemy deployments, and simulation checks that preceded Ashen Hallow. | Earlier game prototype |
-| [Clawgwarts](https://github.com/0xAell/Clawgwarts) | Phaser and TypeScript academy world with agent simulations, interactive stations, and a simulated action queue. | Interactive prototype |
-| [Pilar](https://github.com/0xAell/Pilar) | Shared pixel-art canvas world with in-memory server state and an offline demo. | Mini App prototype; placeholder identity |
+## Experiments
 
-## Market and onchain data tools
+- [Mechabellum prototype](https://github.com/0xAell/Mechabellum-prototype) · Position troops and test upgrades against waves of enemies.
+- [Clawgwarts](https://github.com/0xAell/Clawgwarts) · Follow simulated characters between houses and workstations in a school built with Phaser.
+- [Pilar](https://github.com/0xAell/Pilar) · Build a home plot in a shared pixel-art world.
+- [Overlap](https://github.com/0xAell/Overlap) · Find collaborators on Farcaster and see why each match came up.
+- [Hypercast](https://github.com/0xAell/Hypercast) · Browse Farcaster posts collected through Hypersnap.
+- [Project1](https://github.com/0xAell/Project1) · Study how a SpacetimeDB project fits together.
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Silver Terminal](https://github.com/0xAell/Silver-terminal) | [Open the SLV/USDC charts](https://0xaell.github.io/Silver-terminal/) for downloadable Hyperliquid candles, or [browse the weekly historical reference](https://0xaell.github.io/Silver-terminal/workbench/). | Live static chart site |
-| [Silver](https://github.com/0xAell/Silver) | Charting source and data pipelines behind the terminal and weekly historical reference. | Source and data tooling |
-| [PuppySwap](https://github.com/0xAell/PuppySwap) | Testnet DEX with stable and volatile pools, Slipstream concentrated liquidity, voting escrow, and gauges. [Open interface](https://0xaell.github.io/PuppySwap/) | Testnet web interface & contracts |
+## Archive
 
-## Research and reference
+- **[Warpkeep](https://github.com/0xAell/Warpkeep)** was the predecessor to Nullmere. Development has halted. The [alpha frontend](https://github.com/0xAell/Warpkeep-Live) and [art and audio archive](https://github.com/0xAell/Warpkeep-Assets) remain public.
+- **[Allthing](https://github.com/0xAell/Allthing)** was a Farcaster client built with Rust and Leptos. The [hosted service has closed](https://github.com/0xAell/Allthing/blob/main/docs/WIND-DOWN.md).
+- **[SnapMeter](https://github.com/0xAell/SnapMeter)** tracked active Farcaster accounts across Snapchain and Hypersnap.
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Project1](https://github.com/0xAell/Project1) | SpacetimeDB study and prototype research workspace. | Study workspace |
-
-## Creative work
-
-| Project | Purpose | Status |
-| --- | --- | --- |
-| [Neodym](https://github.com/0xAell/Neodym) | High-fantasy writing, Book One drafts, character studies, and worldbuilding references. | Writing project |
-
-Source archives and upstream-derived projects keep their recorded attribution and licenses. See each repository for the terms attached to its code, data, and media.
+This directory covers public projects with published files. It leaves out forks and empty repositories. Each project keeps its own credits and licensing terms.
 
 ## Contact
 
