@@ -4,7 +4,7 @@
 
 <br />
 
-[**Nullmere**](#nullmere-online) · [**Waypoint**](#waypoint) · [**Games**](#more-games-and-tools) · [**Process**](#how-i-work) · [**Index**](PROJECTS.md)
+[**Films**](#waypoint) · [**Games**](#more-games-and-tools) · [**Process**](#how-i-work) · [**Projects**](PROJECTS.md)
 
 [X: @0xAell](https://x.com/0xAell) · [YouTube](https://www.youtube.com/@0xAell) · [Farcaster: 0xael.eth](https://farcaster.xyz/0xael.eth) · [ael@dotmail.com](mailto:ael@dotmail.com) · [ael@mail.grokbot.com](mailto:ael@mail.grokbot.com)
 
@@ -52,11 +52,12 @@ I make bilingual lyric films so you can follow a song in a language you don’t 
 
 ## How I work
 
-I set the brief, pick what to keep and decide when a build is ready to share. I use Claude, Codex and Gemini to try different approaches, write code, build tests and review each other’s work. I also [checked the model credits in Git](https://github.com/0xAell/Tervain/blob/main/docs/production/case-study.md#model-credits). One squash commit carried 155 credit lines for the same model.
+I set the brief, choose which experiments to keep and decide when a build is ready to share. I work with Claude, Codex and Gemini, often asking one agent to build a prototype and another to find a way to break it.
 
-*What could still be broken if this test passed?* In Ashen Hallow, skipping a fight could leave the right army standing and still change who landed a blow. The [test compares every frame and the strike log](https://github.com/0xAell/Ashen-Hallow/blob/098a7607ea86f5666f5c1facab73131ae8b5f3b7/scripts/testCampaigns.ts#L147-L155).
+In Ashen Hallow, I want to skip a battle and still trust the replay. Checking who won would miss a hit credited to the wrong fighter. The [test compares every frame and the strike log](https://github.com/0xAell/Ashen-Hallow/blob/098a7607ea86f5666f5c1facab73131ae8b5f3b7/scripts/testCampaigns.ts#L147-L155).
 
-[**Who keeps time?**](TIMING.md) · Five short notes on a singer, a clerk, a battle, a building order and a ferry.
+- [**Who keeps time?**](TIMING.md) follows one design question through a lyric film and four games.
+- [**What Git can tell us about AI work**](https://github.com/0xAell/Tervain/blob/main/docs/production/case-study.md#model-credits) looks at how a single commit came to credit one model 155 times.
 
 ---
 
