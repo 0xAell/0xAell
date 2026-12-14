@@ -4,7 +4,7 @@
 
 <br />
 
-[**Nullmere**](#nullmere-online) · [**Waypoint**](#waypoint) · [**Games**](#more-games-and-tools) · [**Index**](PROJECTS.md)
+[**Nullmere**](#nullmere-online) · [**Waypoint**](#waypoint) · [**Games**](#more-games-and-tools) · [**Process**](#how-i-work) · [**Index**](PROJECTS.md)
 
 [X: @0xAell](https://x.com/0xAell) · [YouTube](https://www.youtube.com/@0xAell) · [Farcaster: 0xael.eth](https://farcaster.xyz/0xael.eth) · [ael@dotmail.com](mailto:ael@dotmail.com) · [ael@mail.grokbot.com](mailto:ael@mail.grokbot.com)
 
@@ -46,9 +46,17 @@ I make bilingual lyric films so you can follow a song in a language you don’t 
 
 **[Ante Motum](https://github.com/0xAell/Ante-Motum)** · It’s 17:59. Stand still and your office freezes. Can you get eight clerks to the 18:02 bus? [Roblox game guide](https://github.com/0xAell/Ante-Motum/blob/main/docs/handbook.md).
 
-**[Tervain](https://github.com/0xAell/Tervain)** · [Play the browser RPG prototype](https://0xaell.github.io/Tervain/v0.0.1191/) and cross six realms by ship and sky barge.
+**[Tervain](https://github.com/0xAell/Tervain)** · [Play the browser RPG prototype](https://0xaell.github.io/Tervain/v0.0.1191/) and [see how a conversation unlocks a ferry](https://github.com/0xAell/Tervain/blob/main/docs/production/case-study.md#the-moot-ferry).
 
 **[Aeternum](https://github.com/0xAell/Aeternum)** · Press <kbd>M</kbd> in *WoW Forever* to see dungeon floors, tactics for your class and loot you can equip. [Download the addon](https://github.com/0xAell/Aeternum/releases/latest).
+
+## How I work
+
+I set the brief, pick what to keep and decide when a build is ready to share. I use Claude, Codex and Gemini to try different approaches, write code, build tests and review each other’s work. I also [checked the model credits in Git](https://github.com/0xAell/Tervain/blob/main/docs/production/case-study.md#model-credits). One squash commit carried 155 credit lines for the same model.
+
+*What could still be broken if this test passed?* In Ashen Hallow, skipping a fight could leave the right army standing and still change who landed a blow. The [test compares every frame and the strike log](https://github.com/0xAell/Ashen-Hallow/blob/098a7607ea86f5666f5c1facab73131ae8b5f3b7/scripts/testCampaigns.ts#L147-L155).
+
+[**Who keeps time?**](TIMING.md) · Five short notes on a singer, a clerk, a battle, a building order and a ferry.
 
 ---
 

@@ -1,70 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="100%" role="img" aria-label="Ael (0xAell) — Independent Games, Worlds, Native &amp; Web Engines, and Bilingual Lyric Films">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Ael · 0xAell</title>
+  <desc id="desc">Independent worlds, deterministic game systems, native and browser engines, and bilingual lyric films. A moonlit keep and the rising sun share a lake.</desc>
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080c14"/>
-      <stop offset="52%" stop-color="#0d1522"/>
-      <stop offset="100%" stop-color="#070a10"/>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#060d1c"/><stop offset=".54" stop-color="#10233d"/><stop offset=".83" stop-color="#2d536a"/><stop offset="1" stop-color="#75acc1"/>
     </linearGradient>
-    <radialGradient id="moonGlow" cx="50%" cy="22%" r="58%">
-      <stop offset="0%" stop-color="#d8e4f2" stop-opacity="0.13"/>
-      <stop offset="55%" stop-color="#c9a468" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#080c14" stop-opacity="0"/>
+    <radialGradient id="night">
+      <stop stop-color="#aee4ff" stop-opacity=".92"/><stop offset=".19" stop-color="#7fbbff" stop-opacity=".49"/><stop offset=".48" stop-color="#5584ba" stop-opacity=".33"/><stop offset="1" stop-color="#39649b" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#c9a468" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#c9a468" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#e8eef6" stop-opacity="0.85"/>
-      <stop offset="75%" stop-color="#c9a468" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#c9a468" stop-opacity="0"/>
+    <radialGradient id="morning">
+      <stop stop-color="#ffedac"/><stop offset=".17" stop-color="#ffc263"/><stop offset=".42" stop-color="#eb844a" stop-opacity=".78"/><stop offset=".68" stop-color="#96576c" stop-opacity=".56"/><stop offset="1" stop-color="#5e324e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rock">
+      <stop stop-color="#32537a"/><stop offset=".46" stop-color="#20344f"/><stop offset=".7" stop-color="#423852"/><stop offset="1" stop-color="#b76347"/>
     </linearGradient>
-    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#121c2c" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#0b111b" stop-opacity="0.95"/>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#253852"/><stop offset=".2" stop-color="#162c43"/><stop offset="1" stop-color="#050e1e"/>
     </linearGradient>
+    <linearGradient id="glints" x2="0" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".1"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="300" rx="14"/></clipPath>
+    <path id="pine" d="M0 0 -4 11 -2 10 -7 19 -3 17 -10 29 -5 26 -13 41 -2 38 -2 45 2 45 2 38 12 41 5 26 10 29 3 17 7 19 2 10 4 11Z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="translate(0 17) scale(.65)"/>
+      <use xlink:href="#pine" x="12" y="4"/>
+      <use xlink:href="#pine" transform="translate(23 20) scale(.65)"/>
+      <use xlink:href="#pine" transform="translate(35 13) scale(.85)"/>
+      <use xlink:href="#pine" transform="translate(52 23) scale(.58)"/>
+    </g>
+    <path id="star" d="M0-7 1-1 6 0 1 1 0 7 -1 1 -6 0 -1-1Z"/>
+    <g id="stars">
+      <path d="M0 0h.1m42 31h.2m47-24h.1m19 48h.2m76-39h.1m-23 51h.1m72-40h.1m21-21h.2m54 44h.1m-21 48h.1m-81-14h.1m-136 19h.1m-46 3h.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <use xlink:href="#star" transform="translate(70 48) scale(.78)"/>
+      <use xlink:href="#star" transform="translate(267 58) scale(.42)"/>
+    </g>
+    <g id="glimmer" stroke="currentColor" stroke-linecap="round">
+      <path d="M-84 1H75M-30 4H29m-51 2H18m-30 3H37m-65 2H-4m-39 3H9m10 0h12m-42 4h32m-45 4H12m-37 4h13m6 2h32m-41 4H6m-48 3h25m9 2h38m-49 3h11m-17 5H8m-16 5h17m-4 4h22m-57 4h28m-13 6h24m-7 7h17m-42 3h13m-3 5h18" stroke-width="1.8"/>
+      <path d="M-128 5h76m88 3h88m-205 6h30m84 8h50m-168 4h42m-81 10h62m18-6h17m91 10h29m-145 8h34m52-1h112m-244 10h49m31 9h-59m131-7h32m-44 14h69m-161 9h-76m94 5h60" opacity=".42"/>
+    </g>
   </defs>
-
-  <rect width="1200" height="248" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="248" rx="16" fill="url(#moonGlow)"/>
-  <rect x="1.25" y="1.25" width="1197.5" height="245.5" rx="14.75" fill="none" stroke="#c9a468" stroke-opacity="0.26" stroke-width="1.25"/>
-
-  <!-- Minimal Moon & Lake Horizon Emblem -->
-  <circle cx="600" cy="34" r="10" fill="#e6edf5" fill-opacity="0.92"/>
-  <circle cx="600" cy="34" r="16" fill="none" stroke="#e6edf5" stroke-opacity="0.18" stroke-width="1"/>
-
-  <!-- Name & Handle -->
-  <text x="600" y="88" text-anchor="middle" fill="#f2f6fb" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="36" font-weight="700" letter-spacing="6">
-    AEL  ·  0xAell
-  </text>
-
-  <line x1="290" y1="106" x2="910" y2="106" stroke="url(#rule)" stroke-width="1.2"/>
-
-  <!-- Direct Personal Summary -->
-  <text x="600" y="133" text-anchor="middle" fill="#c7d4e2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500">
-    Independent worlds, deterministic game systems, native &amp; browser engines, and bilingual lyric films
-  </text>
-
-  <!-- Four Concrete Engineering & Creative Pillars -->
-  <g transform="translate(38, 158)">
-    <rect x="0" y="0" width="268" height="66" rx="10" fill="url(#card)" stroke="#9fb6d0" stroke-opacity="0.24"/>
-    <text x="134" y="27" text-anchor="middle" fill="#e8eef6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Native Mac &amp; Persistent Worlds</text>
-    <text x="134" y="47" text-anchor="middle" fill="#8ea3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Swift · Metal · SpacetimeDB · On-Device AI</text>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H1200V215H0Z"/>
+    <ellipse fill="url(#night)" cx="202" cy="100" rx="236" ry="204"/>
+    <ellipse fill="url(#morning)" cx="1007" cy="166" rx="320" ry="208"/>
+    <g fill="#ffecbf" color="#d9eaff">
+      <use xlink:href="#stars" x="18" y="13"/><use xlink:href="#stars" transform="translate(412 8) scale(-.73 .84)" opacity=".58"/>
+      <use xlink:href="#stars" transform="translate(1140 9) scale(-.92 .75)"/>
+      <use xlink:href="#stars" transform="translate(494 9) scale(.69 .39)" opacity=".41"/>
+    </g>
+    <!-- The same orbit carries both lights. -->
+    <g fill="none" stroke="#f9da9b" stroke-width="1">
+      <path d="M-50 209Q304-54 600 32Q934-43 1260 223" opacity=".3"/>
+      <circle cx="202" cy="100" r="56" opacity=".55"/><circle cx="202" cy="100" r="68" opacity=".24"/>
+      <circle cx="1007" cy="166" r="89" opacity=".58"/><circle cx="1007" cy="166" r="97" opacity=".3"/>
+    </g>
+    <circle cx="202" cy="100" r="34" fill="#e5f5fc"/>
+    <circle cx="1007" cy="166" r="55" fill="#ffe29c"/>
+    <path d="M898 137h94l-34 2h-41zm56 11h86l24 2h-98zm63-20h100l-25 3h-63z" fill="#fff2c1" opacity=".6"/>
+    <path fill="url(#rock)" d="M0 136 51 97 104 158 158 141 195 160 222 143 248 152 291 109 324 151 338 145 391 184 428 168 474 199 517 185 580 207 652 192 681 197 738 176 765 190 819 155 835 161 883 112 898 134 919 132 964 165 1011 188 1087 139 1121 101 1133 117 1200 60V217H0Z"/>
+    <path fill="#bad4eb" opacity=".6" d="M252 149 291 109 304 126 292 120 285 133 284 125 272 140 272 133Z"/>
+    <path fill="#182b44" d="M0 120 94 164 143 174 185 194 244 186 274 157 314 173 329 168 361 187 422 185 497 212H0Z"/>
+    <path fill="#3d2d43" d="M736 212 794 190 821 187 845 164 894 159 939 190 1006 204 1046 189 1111 118 1138 134 1200 102V214Z"/>
+    <g fill="#111d31">
+      <path d="M0 119 59 150 102 153 126 179 146 186 171 203 186 214H0ZM232 213 289 192 339 198 372 211 409 214Z"/>
+      <use xlink:href="#grove" transform="translate(115 161) scale(.58)"/><use xlink:href="#grove" transform="translate(267 177) scale(.55)"/>
+      <use xlink:href="#grove" transform="translate(314 186) scale(.37)"/>
+      <!-- Keep, lanterns and pennant -->
+      <path d="M36 164V123H33L42 103 51 123H48V134H62V99H57L70 65 83 99H78V117H90V109H87L96 87 105 109H102V148H108V138L114 126 120 138V170Z"/>
+      <path d="M70 73V48" stroke="#09182c" stroke-width="2"/>
+      <path fill="#ffbc66" d="M71 49Q81 42 94 51L85 51 89 56 71 55Z"/>
+      <path fill="#ffd384" d="M66 103h3v9h-3zm6 0h3v9h-3zm22 10h3v7h-3zm-55 14h3v6h-3zm48-4h3v7h-3zm-20 12h4v7h-4zm27 4h3v4h-3zm18 3h3v5h-3z"/>
+    </g>
+    <path fill="#211d30" d="M803 214 854 189 886 182 898 177 914 178 955 201 993 214ZM1027 214 1084 177 1100 170 1124 128 1141 120 1166 71 1200 49V214Z"/>
+    <path fill="none" stroke="#2c2336" stroke-width="2.1" stroke-linecap="round" d="M919 93q7-3 12 3 1-7 9-9m4-10q6-2 10 3 2-7 8-8m-5 27q4-1 8 2 1-5 6-6"/>
+    <path fill="url(#water)" d="M0 213H1200V300H0Z"/>
+    <ellipse fill="url(#morning)" cx="1007" cy="215" rx="203" ry="91" opacity=".38"/>
+    <use xlink:href="#glimmer" x="202" y="213" color="#b9e5fc" opacity=".79"/>
+    <use xlink:href="#glimmer" x="1007" y="213" color="#ffca76"/>
+    <path fill="none" stroke="#7fb3c8" opacity=".44" d="M329 218H827M355 222h77m21 0h128m-78 3h217m26-2h132m-442 8h63m-88 7h120m39-5h94m-229 21h128m21-6h90m-59 10h149m-272 14h53"/>
+    <g fill="#071122">
+      <path d="M0 190 102 210 181 222 125 228 101 247 216 266 294 266 387 288 480 300H0ZM737 300 899 267 1067 257 1114 230 1032 218 1094 188 1131 177 1200 128V300Z"/>
+      <use xlink:href="#grove" transform="translate(-18 101) scale(2.5)"/><use xlink:href="#grove" transform="translate(95 179) scale(.93)"/>
+      <use xlink:href="#grove" transform="translate(1099 145) scale(1.4)"/><use xlink:href="#grove" transform="translate(1210 48) scale(-2.69 3.4)"/>
+    </g>
+    <!-- A boat between the two shores. -->
+    <g fill="#071122">
+      <path d="M567 223Q598 227 628 220L619 230H578ZM599 190V221H576Q592 207 599 190ZM603 198 618 219H603Z"/>
+      <path d="M601 187V225" stroke="#071122" stroke-width="2"/>
+      <path d="M570 234h42m-28 4h36m-29 5h10" stroke="#091727" stroke-width="2"/>
+      <circle cx="620" cy="221" r="2.5" fill="#ffce76"/>
+    </g>
+    <g text-anchor="middle">
+      <g id="signature">
+        <path d="M502 32H582M618 32H698" stroke="#d9ae68" opacity=".67"/>
+        <use xlink:href="#star" fill="#ffdb91" transform="translate(600 32) scale(1.65)"/>
+        <text x="600" y="99" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="58" letter-spacing="5" fill="#fff6e3">AEL · 0xAell</text>
+      </g>
+      <text id="line" x="600" y="137" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="21" fill="#e0eaf6">Independent worlds, deterministic game systems,<tspan x="600" dy="28">native &amp; browser engines, and bilingual lyric films</tspan></text>
+    </g>
   </g>
-
-  <g transform="translate(320, 158)">
-    <rect x="0" y="0" width="272" height="66" rx="10" fill="url(#card)" stroke="#c9a468" stroke-opacity="0.28"/>
-    <text x="136" y="27" text-anchor="middle" fill="#f0d39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Open-World RPG &amp; AI R&amp;D</text>
-    <text x="136" y="47" text-anchor="middle" fill="#8ea3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">TypeScript · C# WASM · Three.js · UE 5.9</text>
-  </g>
-
-  <g transform="translate(606, 158)">
-    <rect x="0" y="0" width="272" height="66" rx="10" fill="url(#card)" stroke="#9fb6d0" stroke-opacity="0.24"/>
-    <text x="136" y="27" text-anchor="middle" fill="#e8eef6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Tactical Sims &amp; Live Addons</text>
-    <text x="136" y="47" text-anchor="middle" fill="#8ea3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Deterministic Combat · Luau · WoW Lua</text>
-  </g>
-
-  <g transform="translate(892, 158)">
-    <rect x="0" y="0" width="270" height="66" rx="10" fill="url(#card)" stroke="#c9a468" stroke-opacity="0.28"/>
-    <text x="135" y="27" text-anchor="middle" fill="#f0d39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Bilingual Lyric Cinema</text>
-    <text x="135" y="47" text-anchor="middle" fill="#8ea3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Word-Timed Translations · Motion Art</text>
-  </g>
+  <style>
+    @media (max-width: 550px) {
+      #line { display: none }
+      #signature { transform: translate(-240px, 6px) scale(1.4) }
+    }
+  </style>
 </svg>

@@ -1,6 +1,8 @@
 # Project index
 
-[← Ael’s profile](https://github.com/0xAell) · [Games](#games) · [Tervain editions](#tervain) · [Films and fiction](#films-and-fiction) · [Tools](#tools) · [Experiments](#experiments) · [Archive](#archive)
+[← Ael’s profile](https://github.com/0xAell) · [Games](#games) · [Tervain editions](#tervain) · [Films and fiction](#films-and-fiction) · [Tools](#tools) · [Experiments](#experiments) · [Archive](#archive) · [Credits and reuse](#credits-and-reuse)
+
+[**Who keeps time?**](TIMING.md) follows one design question through a lyric film and four games.
 
 ## Games
 
@@ -13,7 +15,7 @@
 
 Found a city beside the players who arrived with you. Together you can hold a mountain pass, raid a barrow or race to raise a Moonspire. The winning alliance names the Lord of the Mere.
 
-[Watch the trailer](https://github.com/0xAell/Nullmere/releases/tag/trailer) · [Visit Nullmere](https://nullmere.online) · [Swift, Metal and SpacetimeDB](https://github.com/0xAell/Nullmere)
+[Watch the trailer](https://github.com/0xAell/Nullmere/releases/tag/trailer) · [Visit Nullmere](https://nullmere.online) · [Swift, Metal and SpacetimeDB](https://github.com/0xAell/Nullmere) · [How the trailer was made](https://github.com/0xAell/Nullmere/blob/main/docs/DEVELOPING.md#the-trailer)
 
 ### [Ashen Hallow](https://github.com/0xAell/Ashen-Hallow) · Browser and offline
 
@@ -25,7 +27,7 @@ A single-player fantasy autobattler. Study the opposing formation before spendin
 
 Stop moving to freeze your room at the Office of Hours. Each player controls their own clock. Every clerk rescued lights another window on the bus for everyone.
 
-[Game handbook](https://github.com/0xAell/Ante-Motum/blob/main/docs/handbook.md) · [Luau source](https://github.com/0xAell/Ante-Motum) · [Build checks](https://github.com/0xAell/Ante-Motum/actions/workflows/check.yml)
+[Game handbook](https://github.com/0xAell/Ante-Motum/blob/main/docs/handbook.md) · [Luau source](https://github.com/0xAell/Ante-Motum) · [Hear the score](https://github.com/0xAell/Ante-Motum/blob/main/docs/audio.md) · [Two-player test plan](https://github.com/0xAell/Ante-Motum/blob/main/docs/playtest.md#one-server-two-clocks)
 
 ## Tervain
 
@@ -72,13 +74,13 @@ In *The Ninth Candle*, chapel copyist Elsbet Vale discovers that a bailiff is er
 
 ## Tools
 
-- **[Aeternum](https://github.com/0xAell/Aeternum)** adds dungeon maps, character-specific boss tactics and trainer locations to *World of Warcraft: Forever*. [Download the Lua addon](https://github.com/0xAell/Aeternum/releases/latest) · [View a dungeon guide](assets/aeternum/forever-boss-guide.jpg)
+- **[Aeternum](https://github.com/0xAell/Aeternum)** adds dungeon maps, character-specific boss tactics and trainer locations to *World of Warcraft: Forever*. [Download the Lua addon](https://github.com/0xAell/Aeternum/releases/latest) · [View a dungeon guide](assets/aeternum/forever-boss-guide.jpg) · [How boss positions are checked against combat logs](https://github.com/0xAell/Aeternum/blob/main/DATA_SOURCES.md#floor-art-and-boss-locations)
 - **[Silver](https://github.com/0xAell/Silver)** builds charts from saved datasets. [Explore SLV/USDC candles](https://0xaell.github.io/Silver-terminal/) · [View weekly silver prices since 1999](https://0xaell.github.io/Silver-terminal/workbench/) · [Published files](https://github.com/0xAell/Silver-terminal)
 - **[PuppySwap](https://github.com/0xAell/PuppySwap)** is a DogeOS Chikyū testnet exchange with swaps, liquidity pools and voting. [Preview the interface](https://0xaell.github.io/PuppySwap/) · [Read the architecture notes](https://github.com/0xAell/PuppySwap/blob/main/docs/architecture.md)
 
 ## Experiments
 
-- [Mechabellum prototype](https://github.com/0xAell/Mechabellum-prototype) · Position troops and test upgrades against waves of enemies.
+- [Ashen Hallow’s first prototype](https://github.com/0xAell/Mechabellum-prototype) · See how the formation and upgrade rules started.
 - [Clawgwarts](https://github.com/0xAell/Clawgwarts) · Follow simulated characters between houses and workstations in a school built with Phaser.
 - [Pilar](https://github.com/0xAell/Pilar) · Build a home plot in a shared pixel-art world.
 - [Overlap](https://github.com/0xAell/Overlap) · Find collaborators on Farcaster and see why each match came up.
@@ -91,7 +93,32 @@ In *The Ninth Candle*, chapel copyist Elsbet Vale discovers that a bailiff is er
 - **[Allthing](https://github.com/0xAell/Allthing)** was a Farcaster client built with Rust and Leptos. The [hosted service has closed](https://github.com/0xAell/Allthing/blob/main/docs/WIND-DOWN.md).
 - **[SnapMeter](https://github.com/0xAell/SnapMeter)** tracked active Farcaster accounts across Snapchain and Hypersnap.
 
-This directory covers public projects with published files. It leaves out forks and empty repositories. Each project keeps its own credits and licensing terms.
+This directory covers public projects with published files. It leaves out forks and empty repositories.
+
+## Credits and reuse
+
+The six pinned projects have different terms. These links separate the code from the material it presents.
+
+| Project | Code, assets and credits |
+| --- | --- |
+| [Nullmere](https://github.com/0xAell/Nullmere#license) | AGPL-3.0-only covers code, art, sound and documentation. See the name exclusions and sample credits. |
+| [Waypoint](https://github.com/0xAell/Waypoint#credits-and-rights) | MIT covers the catalog tooling. Each film credits its artists. |
+| [Ashen Hallow](https://github.com/0xAell/Ashen-Hallow#credits) | The project uses the Unlicense. Cinzel and Figtree have separate font licenses. |
+| [Tervain](https://github.com/0xAell/Tervain/blob/main/LICENSE-SCOPE.md) | PolyForm Noncommercial 1.0.0 covers eligible code. Media, dependencies and research materials have separate terms. |
+| [Aeternum](https://github.com/0xAell/Aeternum/blob/main/LICENSE) | GPLv3 covers the addon. The [data sources](https://github.com/0xAell/Aeternum/blob/main/DATA_SOURCES.md) identify the map and encounter records. |
+| [Ante Motum](https://github.com/0xAell/Ante-Motum/blob/main/docs/credits.md) | The owners reserve the original work. The credits identify the model, audio and third-party materials. |
+
+### Read the larger projects locally
+
+For a quick code review, start with the current sources and leave most media on GitHub. These commands fetch just enough to read the selected folders. A full build needs additional files.
+
+```sh
+git clone --depth 1 --filter=blob:none --sparse https://github.com/0xAell/Nullmere.git
+git -C Nullmere sparse-checkout set Sources realm docs
+
+git clone --depth 1 --filter=blob:none --sparse https://github.com/0xAell/Tervain.git
+git -C Tervain sparse-checkout set v0.0.1191/src docs/production
+```
 
 ## Contact
 
