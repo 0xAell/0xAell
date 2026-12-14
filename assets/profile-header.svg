@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="100%" role="img" aria-label="Ael (0xAell) — Independent Games, Worlds, Native &amp; Web Engines, and Bilingual Lyric Films">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c14"/>
+      <stop offset="52%" stop-color="#0d1522"/>
+      <stop offset="100%" stop-color="#070a10"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#d8e4f2" stop-opacity="0.13"/>
+      <stop offset="55%" stop-color="#c9a468" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#080c14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9a468" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#c9a468" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#e8eef6" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#c9a468" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#c9a468" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121c2c" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0b111b" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="248" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="248" rx="16" fill="url(#moonGlow)"/>
+  <rect x="1.25" y="1.25" width="1197.5" height="245.5" rx="14.75" fill="none" stroke="#c9a468" stroke-opacity="0.26" stroke-width="1.25"/>
+
+  <!-- Minimal Moon & Lake Horizon Emblem -->
+  <circle cx="600" cy="34" r="10" fill="#e6edf5" fill-opacity="0.92"/>
+  <circle cx="600" cy="34" r="16" fill="none" stroke="#e6edf5" stroke-opacity="0.18" stroke-width="1"/>
+
+  <!-- Name & Handle -->
+  <text x="600" y="88" text-anchor="middle" fill="#f2f6fb" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="36" font-weight="700" letter-spacing="6">
+    AEL  ·  0xAell
+  </text>
+
+  <line x1="290" y1="106" x2="910" y2="106" stroke="url(#rule)" stroke-width="1.2"/>
+
+  <!-- Direct Personal Summary -->
+  <text x="600" y="133" text-anchor="middle" fill="#c7d4e2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="500">
+    Independent worlds, deterministic game systems, native &amp; browser engines, and bilingual lyric films
+  </text>
+
+  <!-- Four Concrete Engineering & Creative Pillars -->
+  <g transform="translate(38, 158)">
+    <rect x="0" y="0" width="268" height="66" rx="10" fill="url(#card)" stroke="#9fb6d0" stroke-opacity="0.24"/>
+    <text x="134" y="27" text-anchor="middle" fill="#e8eef6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Native Mac &amp; Persistent Worlds</text>
+    <text x="134" y="47" text-anchor="middle" fill="#8ea3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Swift · Metal · SpacetimeDB · On-Device AI</text>
+  </g>
+
+  <g transform="translate(320, 158)">
+    <rect x="0" y="0" width="272" height="66" rx="10" fill="url(#card)" stroke="#c9a468" stroke-opacity="0.28"/>
+    <text x="136" y="27" text-anchor="middle" fill="#f0d39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Open-World RPG &amp; AI R&amp;D</text>
+    <text x="136" y="47" text-anchor="middle" fill="#8ea3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">TypeScript · C# WASM · Three.js · UE 5.9</text>
+  </g>
+
+  <g transform="translate(606, 158)">
+    <rect x="0" y="0" width="272" height="66" rx="10" fill="url(#card)" stroke="#9fb6d0" stroke-opacity="0.24"/>
+    <text x="136" y="27" text-anchor="middle" fill="#e8eef6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Tactical Sims &amp; Live Addons</text>
+    <text x="136" y="47" text-anchor="middle" fill="#8ea3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Deterministic Combat · Luau · WoW Lua</text>
+  </g>
+
+  <g transform="translate(892, 158)">
+    <rect x="0" y="0" width="270" height="66" rx="10" fill="url(#card)" stroke="#c9a468" stroke-opacity="0.28"/>
+    <text x="135" y="27" text-anchor="middle" fill="#f0d39e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Bilingual Lyric Cinema</text>
+    <text x="135" y="47" text-anchor="middle" fill="#8ea3ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Word-Timed Translations · Motion Art</text>
+  </g>
+</svg>
