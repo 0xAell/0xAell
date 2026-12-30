@@ -1,21 +1,18 @@
 # Project index
 
-[← Ael’s profile](https://github.com/0xAell) · [Games](#games) · [Tervain editions](#tervain) · [Films and fiction](#films-and-fiction) · [Tools](#tools) · [Experiments](#experiments) · [Archive](#archive) · [Credits and reuse](#credits-and-reuse)
+[← Ael’s profile](https://github.com/0xAell) · [Games](#games) · [Tervain editions](#tervain) · [Films](#films) · [Tools](#tools) · [Experiments](#experiments) · [Archive](#archive) · [Credits and reuse](#credits-and-reuse)
 
-[**Who keeps time?**](TIMING.md) follows one design question through a lyric film and four games.
+[**What counts as a drop?**](COUNTING.md) follows one item from the source records to a dungeon map. [**Who keeps time?**](TIMING.md) follows one design question through a lyric film and four games.
 
 ## Games
 
-### [Nullmere Online](https://github.com/0xAell/Nullmere) · In development for Mac
+### [Waypoint](https://github.com/0xAell/Waypoint) · Browser game
 
-<p align="center">
-  <a href="https://github.com/0xAell/Nullmere/releases/tag/trailer"><img src="assets/nullmere/citadel-night.jpg" width="49%" alt="Nullmere’s citadel and lanterns at night. Watch the trailer."></a>
-  <a href="https://nullmere.online"><img src="assets/nullmere/moonlit-lake.jpg" width="49%" alt="Moonlight reflected in the lake. Visit Nullmere Online."></a>
-</p>
+Drive Line 13, take a window seat or explore the town beyond the last row of seats. [Play online](https://0xaell.github.io/Waypoint/) · [Choose a journey](https://0xaell.github.io/Waypoint/#trips) · [Read the workshop notes](https://github.com/0xAell/Waypoint/blob/main/game/README.md)
 
-Found a city beside the players who arrived with you. Together you can hold a mountain pass, raid a barrow or race to raise a Moonspire. The winning alliance names the Lord of the Mere.
+### [Brackenwake](https://github.com/0xAell/Brackenwake) · Offline colony simulation
 
-[Watch the trailer](https://github.com/0xAell/Nullmere/releases/tag/trailer) · [Visit Nullmere](https://nullmere.online) · [Swift, Metal and SpacetimeDB](https://github.com/0xAell/Nullmere) · [How the trailer was made](https://github.com/0xAell/Nullmere/blob/main/docs/DEVELOPING.md#the-trailer)
+Three settlers, six meals and a boat that passes in the night. Keep the camp fed and light a beacon. [Start a colony](https://github.com/0xAell/Brackenwake#play) · [Read the simulation](https://github.com/0xAell/Brackenwake/blob/main/src/sim.js) · [Follow the first week](https://github.com/0xAell/Brackenwake/blob/main/tests/marooned.test.mjs)
 
 ### [Ashen Hallow](https://github.com/0xAell/Ashen-Hallow) · Browser and offline
 
@@ -31,7 +28,7 @@ Stop moving to freeze your room at the Office of Hours. Each player controls the
 
 ## Tervain
 
-Each link opens a different RPG prototype in your browser. Start with **The Sundered Accord** for travel or **The Witness Roads** for a village mystery.
+Each link opens a different RPG prototype in your browser. Start with **The Tidebound** to carry a charter across six shores. You can also explore earlier approaches to travel and trade.
 
 <p align="center">
   <a href="https://0xaell.github.io/Tervain/v0.0.1191/"><img src="assets/tervain/sundered-accord-chart.jpg" width="50.3%" alt="Open The Sundered Accord, a voyage across six realms."></a>
@@ -40,6 +37,7 @@ Each link opens a different RPG prototype in your browser. Start with **The Sund
 
 | Play an edition | Where to start |
 | --- | --- |
+| [The Tidebound](https://0xaell.github.io/Tervain/v0.0.1198/)<br>`0.0.1198` | Meet Teodor in Wellcross and take the uphill road to Iselde. |
 | [The Sundered Accord](https://0xaell.github.io/Tervain/v0.0.1191/)<br>`0.0.1191` | Check the timetable and catch a ship or sky barge to another realm. |
 | [The Witness Roads](https://0xaell.github.io/Tervain/v0.0.1190/)<br>`0.0.1190` | Help the carters repair a washed-out bridge and investigate a dispute over water. |
 | [The Wandering Isle](https://0xaell.github.io/Tervain/v0.0.1189/)<br>`0.0.1189` | Sail on the back of a giant turtle. Ring a bell to reveal the reefs. |
@@ -49,7 +47,7 @@ Each link opens a different RPG prototype in your browser. Start with **The Sund
 
 [Source](https://github.com/0xAell/Tervain) · [Engineering case study](https://github.com/0xAell/Tervain/blob/main/docs/production/case-study.md) · [Search the version history](https://0xaell.github.io/Tervain/history/) · [Preview builds](https://github.com/0xAell/tervain-preview)
 
-## Films and fiction
+## Films
 
 ### [Waypoint](https://github.com/0xAell/Waypoint) · Bilingual lyric films
 
@@ -64,13 +62,7 @@ A translation lights up as its matching words are sung. You can follow the origi
 - [Родится солнце · The Sun Will Be Born](https://www.youtube.com/watch?v=_qtK3dAkF6c) by Green Apelsin. A winged sun takes shape in gold ink.
 - [Кэцхен · Mountain Witches](https://www.youtube.com/watch?v=h-ahVVfUcnw) by Канцлер ГИ. Follow the Russian lyrics alongside the English translation.
 
-[All films and credits](https://github.com/0xAell/Waypoint#catalog) · [Translation and timing](https://github.com/0xAell/Waypoint/blob/main/docs/how-its-made.md) · [YouTube](https://www.youtube.com/@0xAell)
-
-### [Neodym](https://github.com/0xAell/Neodym) · Fantasy manuscript
-
-In *The Ninth Candle*, chapel copyist Elsbet Vale discovers that a bailiff is erasing a widow’s marriage to take her land. Signing the false record could keep Elsbet’s own family safe.
-
-[Read chapter one, The Fair Copy](https://github.com/0xAell/Neodym/blob/main/book-one/manuscript/chapter-01-the-fair-copy.md) · [Browse the manuscript](https://github.com/0xAell/Neodym/tree/main/book-one/manuscript)
+[All films and credits](https://github.com/0xAell/Waypoint#watch-the-films) · [Translation and timing](https://github.com/0xAell/Waypoint/blob/main/docs/how-its-made.md) · [YouTube](https://www.youtube.com/@0xAell)
 
 ## Tools
 
@@ -80,6 +72,7 @@ In *The Ninth Candle*, chapel copyist Elsbet Vale discovers that a bailiff is er
 
 ## Experiments
 
+- [Agent Replay Lab](https://github.com/0xAell/agent-replay-lab) · Compare rescue strategies and replay the decisions that shaped each outcome.
 - [Ashen Hallow’s first prototype](https://github.com/0xAell/Mechabellum-prototype) · See how the formation and upgrade rules started.
 - [Clawgwarts](https://github.com/0xAell/Clawgwarts) · Follow simulated characters between houses and workstations in a school built with Phaser.
 - [Pilar](https://github.com/0xAell/Pilar) · Build a home plot in a shared pixel-art world.
@@ -89,35 +82,29 @@ In *The Ninth Candle*, chapel copyist Elsbet Vale discovers that a bailiff is er
 
 ## Archive
 
-- **[Warpkeep](https://github.com/0xAell/Warpkeep)** was the predecessor to Nullmere. Development has halted. The [alpha frontend](https://github.com/0xAell/Warpkeep-Live) and [art and audio archive](https://github.com/0xAell/Warpkeep-Assets) remain public.
+- **[Warpkeep](https://github.com/0xAell/Warpkeep-Live)** was a persistent multiplayer strategy game built as a Farcaster Mini App. Development has halted. The [frontend archive](https://github.com/0xAell/Warpkeep-Live) and [game assets](https://github.com/0xAell/Warpkeep-Assets) are public.
 - **[Allthing](https://github.com/0xAell/Allthing)** was a Farcaster client built with Rust and Leptos. The [hosted service has closed](https://github.com/0xAell/Allthing/blob/main/docs/WIND-DOWN.md).
-- **[SnapMeter](https://github.com/0xAell/SnapMeter)** tracked active Farcaster accounts across Snapchain and Hypersnap.
-
-This directory covers public projects with published files. It leaves out forks and empty repositories.
 
 ## Credits and reuse
 
-The six pinned projects have different terms. These links separate the code from the material it presents.
+The project notes explain which permissions apply to code, artwork, data and audio.
 
 | Project | Code, assets and credits |
 | --- | --- |
-| [Nullmere](https://github.com/0xAell/Nullmere#license) | AGPL-3.0-only covers code, art, sound and documentation. See the name exclusions and sample credits. |
+| [Brackenwake](https://github.com/0xAell/Brackenwake#reference-and-art) | The reference notes describe the original game art, generated sprites and simulation study. |
 | [Waypoint](https://github.com/0xAell/Waypoint#credits-and-rights) | MIT covers the catalog tooling. Each film credits its artists. |
 | [Ashen Hallow](https://github.com/0xAell/Ashen-Hallow#credits) | The project uses the Unlicense. Cinzel and Figtree have separate font licenses. |
 | [Tervain](https://github.com/0xAell/Tervain/blob/main/LICENSE-SCOPE.md) | PolyForm Noncommercial 1.0.0 covers eligible code. Media, dependencies and research materials have separate terms. |
 | [Aeternum](https://github.com/0xAell/Aeternum/blob/main/LICENSE) | GPLv3 covers the addon. The [data sources](https://github.com/0xAell/Aeternum/blob/main/DATA_SOURCES.md) identify the map and encounter records. |
 | [Ante Motum](https://github.com/0xAell/Ante-Motum/blob/main/docs/credits.md) | The owners reserve the original work. The credits identify the model, audio and third-party materials. |
 
-### Read the larger projects locally
+### Read the Tervain source locally
 
 For a quick code review, start with the current sources and leave most media on GitHub. These commands fetch just enough to read the selected folders. A full build needs additional files.
 
 ```sh
-git clone --depth 1 --filter=blob:none --sparse https://github.com/0xAell/Nullmere.git
-git -C Nullmere sparse-checkout set Sources realm docs
-
 git clone --depth 1 --filter=blob:none --sparse https://github.com/0xAell/Tervain.git
-git -C Tervain sparse-checkout set v0.0.1191/src docs/production
+git -C Tervain sparse-checkout set v0.0.1198/src docs/production
 ```
 
 ## Contact

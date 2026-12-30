@@ -3,16 +3,17 @@
 This repository presents Ael's work. `README.md` is the public profile, not a
 release ledger or a substitute for individual project documentation.
 
+- Keep the landing page brief and focused on the projects. Keep personal
+  timelines and application materials out of the public profile.
 - Follow the owner's current request. Verify project descriptions against their
   repositories before adding claims.
 - Lead with product purpose and concrete engineering work. Keep the voice direct,
   professional, and personal. Avoid vanity statistics, stale inventory counts,
   decorative badge walls, invented credentials, and unsupported success claims.
-- Distinguish live products from development targets. The profile rests on two
-  pillars: Waypoint, the published catalog of bilingual lyric videos, and
-  Nullmere, which is in development and keeps its moonlit lake image. Tervain is
-  one line with its live link: a playable browser prototype. Warpkeep has halted
-  and is always described as halted.
+- Distinguish live products from archives. Warpkeep is a halted Farcaster
+  Mini App with public screenshots and artwork. Aeternum is a released
+  World of Warcraft add-on. Waypoint is a playable browser game with a
+  collection of bilingual films. Tervain is a playable browser prototype.
 - Feature public projects only. Do not expose private repository names, local
   paths, credentials, or operational details in the public profile.
 - Preserve the owner's identity and links unless asked to change them. Verify
