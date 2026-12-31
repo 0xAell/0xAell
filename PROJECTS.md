@@ -1,9 +1,10 @@
 # Project index
 
-[← Ael’s profile](https://github.com/0xAell) · [Games](#games) · [Tervain editions](#tervain) · [Films](#films) · [Tools](#tools) · [Experiments](#experiments) · [Archive](#archive) · [Credits and reuse](#credits-and-reuse)
+[← Ael’s profile](https://github.com/0xAell) · [Engineering notes](#engineering-notes) · [Games](#games) · [Tervain editions](#tervain) · [Films](#films) · [Tools](#tools) · [Experiments](#experiments) · [Archive](#archive) · [Credits and reuse](#credits-and-reuse)
 
 ## Engineering notes
 
+- [The night timetable](NIGHT.md) · The stars in the banner follow the songs on Line 13. A short Python program turns the twelve constellations into tickets.
 - [Returning to the same keep](https://github.com/0xAell/Warpkeep-Live#returning-to-the-same-keep) · Cloudflare Workers verified the player’s identity. SpacetimeDB checked each worker assignment.
 - [What counts as a drop?](COUNTING.md) · I used Python to separate confirmed drops from party rolls before importing the results into Lua.
 - [Who keeps time?](TIMING.md) · A singer holds a note. A player skips a battle. Which clock should the software follow?
@@ -13,7 +14,7 @@
 
 ### [Waypoint](https://github.com/0xAell/Waypoint) · Browser game
 
-Drive Line 13, take a window seat or explore the town beyond the last row of seats.
+Drive Line 13, take a window seat or follow the aisle past the last row and out into town.
 
 [Play online](https://0xaell.github.io/Waypoint/) · [How the jukebox works](https://github.com/0xAell/Waypoint#songs-between-stops) · [Build the game](https://github.com/0xAell/Waypoint/blob/main/game/README.md)
 
@@ -65,7 +66,7 @@ Explore [seven playable editions](https://0xaell.github.io/Tervain/showcase/#edi
   <a href="https://www.youtube.com/watch?v=_qtK3dAkF6c"><img src="assets/waypoint/sun-will-be-born-folio.gif" width="39%" alt="Watch The Sun Will Be Born by Green Apelsin. Wings unfold in gold ink."></a>
 </p>
 
-A translation lights up as its matching words are sung. You can follow the original and the translation at the same time, even when the languages put the words in a different order.
+The translated words light up as the singer reaches them. You can follow the original and the translation at the same time, even when the languages put the words in a different order.
 
 - [Солнышко · Little Sun](https://www.youtube.com/watch?v=QCS4topzxc8) by Settlers. Sunlight spreads across a canyon lake.
 - [Родится солнце · The Sun Will Be Born](https://www.youtube.com/watch?v=_qtK3dAkF6c) by Green Apelsin. A winged sun takes shape in gold ink.
@@ -87,7 +88,7 @@ A translation lights up as its matching words are sung. You can follow the origi
 - [Pilar](https://github.com/0xAell/Pilar) · Build a home plot in a shared pixel-art world.
 - [Overlap](https://github.com/0xAell/Overlap) · Find collaborators on Farcaster and see why each match came up.
 - [Hypercast](https://github.com/0xAell/Hypercast) · Browse Farcaster posts collected through Hypersnap.
-- [Project1](https://github.com/0xAell/Project1) · Study how a SpacetimeDB project fits together.
+- [Project1](https://github.com/0xAell/Project1) · Read an early set of study notes alongside a snapshot of the SpacetimeDB documentation.
 
 ## Archive
 

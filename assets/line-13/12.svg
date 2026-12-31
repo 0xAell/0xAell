@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="156" viewBox="0 0 300 156">
+  <title>12 · Along for the ride · 24:33</title>
+  <defs>
+    <radialGradient id="sky" cx="82%" cy="65%" r="88%">
+      <stop stop-color="#efb5b2" stop-opacity=".4"/><stop offset=".42" stop-color="#283456"/>
+      <stop offset="1" stop-color="#0c1427"/>
+    </radialGradient>
+    <clipPath id="paper">
+      <path d="M10 1H290Q299 1 299 10V100A10 10 0 0 0 299 120V146Q299 155 290 155H10Q1 155 1 146V120A10 10 0 0 0 1 100V10Q1 1 10 1Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <rect width="300" height="156" fill="#0c1427"/>
+    <rect width="300" height="110" fill="url(#sky)"/>
+    <path fill="#0c1427" opacity=".7" d="M0 86 58 102 132 96 174 85 210 97 270 83 300 88V112H0Z"/>
+    <g fill="#efb5b2" stroke="#efb5b2" stroke-width="1.7" stroke-linejoin="round"
+       stroke-linecap="round" transform="translate(197 34)">
+      <path d="M49 13A23 23 0 1 0 62 50A25 25 0 0 1 49 13Z"/>
+      <path d="M-1 72 8 53 5 55 13 35 21 55 17 52 28 72ZM48 72 60 51 56 53 64 34 73 55 68 52 78 72Z"/>
+      <path fill="#ffdc8a" d="M35 71Q30 67 37 57V65L42 61Q44 70 35 71Z"/>
+    </g>
+    <polyline points="92.9,74.1 76.0,91.0 50.6,84.6 37.9,69.8 73.9,59.2 90.8,39.1 122.6,51.8 150.1,37.0" fill="none" stroke="#9eb3d1" stroke-width="1.25"/>
+    <circle cx="76.0" cy="91.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="50.6" cy="84.6" r="2.4" fill="#eef8ff"/>
+    <circle cx="37.9" cy="69.8" r="2.4" fill="#eef8ff"/>
+    <circle cx="73.9" cy="59.2" r="2.4" fill="#eef8ff"/>
+    <circle cx="90.8" cy="39.1" r="2.4" fill="#eef8ff"/>
+    <circle cx="122.6" cy="51.8" r="2.4" fill="#eef8ff"/>
+    <circle cx="150.1" cy="37.0" r="2.4" fill="#eef8ff"/>
+    <path transform="translate(92.9 74.1)" fill="#ffd480" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z"/>
+    <path d="M16 110H284" stroke="#d0b483" stroke-dasharray="3 5"/>
+    <g font-family="ui-monospace, monospace" font-size="15" fill="#ffdda2">
+      <text x="18" y="23" letter-spacing="2">LINE 13 · 12</text>
+      <text x="280" y="23" text-anchor="end">24:33</text>
+    </g>
+    <text x="18" y="141" font-family="Georgia, serif" font-size="23" fill="#fff4da">Along for the ride</text>
+    <path d="M262 133H280M273 126 280 133 273 140" stroke="#ffda92" stroke-width="2" fill="none"/>
+  </g>
+</svg>

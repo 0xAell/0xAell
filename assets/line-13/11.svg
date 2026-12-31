@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="156" viewBox="0 0 300 156">
+  <title>11 · Signal fires · 30:45</title>
+  <defs>
+    <radialGradient id="sky" cx="82%" cy="65%" r="88%">
+      <stop stop-color="#ff8855" stop-opacity=".4"/><stop offset=".42" stop-color="#283456"/>
+      <stop offset="1" stop-color="#0c1427"/>
+    </radialGradient>
+    <clipPath id="paper">
+      <path d="M10 1H290Q299 1 299 10V100A10 10 0 0 0 299 120V146Q299 155 290 155H10Q1 155 1 146V120A10 10 0 0 0 1 100V10Q1 1 10 1Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <rect width="300" height="156" fill="#0c1427"/>
+    <rect width="300" height="110" fill="url(#sky)"/>
+    <path fill="#0c1427" opacity=".7" d="M0 86 58 102 132 96 174 85 210 97 270 83 300 88V112H0Z"/>
+    <g fill="#ff8855" stroke="#ff8855" stroke-width="1.7" stroke-linejoin="round"
+       stroke-linecap="round" transform="translate(197 34)">
+      <path d="M4 72V55L13 46V29H23V48L29 52V72ZM34 72V45L46 35V25H59V40L66 46V72Z"/>
+      <path stroke="#ffcc70" fill="#ffe79f" d="M17 24Q9 20 18 12L19 17 23 14Q23 23 17 24ZM51 21Q41 18 51 5L52 14 58 10Q59 19 51 21Z"/>
+      <path stroke="none" fill="#18142a" d="M12 69V60Q17 53 22 60V69ZM45 69V54Q51 44 57 54V69Z"/>
+    </g>
+    <polyline points="60.7,91.0 46.0,79.0 57.3,61.7 76.0,67.7 86.0,55.0 70.0,44.3 115.3,37.0 129.3,45.7 142.0,39.0" fill="none" stroke="#9eb3d1" stroke-width="1.25"/>
+    <circle cx="46.0" cy="79.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="57.3" cy="61.7" r="2.4" fill="#eef8ff"/>
+    <circle cx="76.0" cy="67.7" r="2.4" fill="#eef8ff"/>
+    <circle cx="86.0" cy="55.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="70.0" cy="44.3" r="2.4" fill="#eef8ff"/>
+    <circle cx="115.3" cy="37.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="129.3" cy="45.7" r="2.4" fill="#eef8ff"/>
+    <circle cx="142.0" cy="39.0" r="2.4" fill="#eef8ff"/>
+    <path transform="translate(60.7 91.0)" fill="#ffd480" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z"/>
+    <path d="M16 110H284" stroke="#d0b483" stroke-dasharray="3 5"/>
+    <g font-family="ui-monospace, monospace" font-size="15" fill="#ffdda2">
+      <text x="18" y="23" letter-spacing="2">LINE 13 · 11</text>
+      <text x="280" y="23" text-anchor="end">30:45</text>
+    </g>
+    <text x="18" y="141" font-family="Georgia, serif" font-size="23" fill="#fff4da">Signal fires</text>
+    <path d="M262 133H280M273 126 280 133 273 140" stroke="#ffda92" stroke-width="2" fill="none"/>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
   <title id="title">Ael · 0xAell</title>
-  <desc id="desc">Games, tools and film. A moonlit keep and the rising sun share a lake.</desc>
+  <desc id="desc">Between the moonlit keep and a wizard on the far shore, 89 stars trace the twelve journeys of Waypoint.</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#060d1c"/><stop offset=".54" stop-color="#10233d"/><stop offset=".83" stop-color="#2d536a"/><stop offset="1" stop-color="#75acc1"/>
@@ -17,9 +17,31 @@
     <linearGradient id="water" x2="0" y2="1">
       <stop stop-color="#253852"/><stop offset=".2" stop-color="#162c43"/><stop offset="1" stop-color="#050e1e"/>
     </linearGradient>
-    <linearGradient id="glints" x2="0" y2="1">
-      <stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".1"/>
+    <radialGradient id="aurora">
+      <stop stop-color="#668dff" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#58208d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fire">
+      <stop stop-color="#fffcca"/><stop offset=".1" stop-color="#fff19d" stop-opacity=".79"/>
+      <stop offset=".35" stop-color="#ff9535" stop-opacity=".47"/><stop offset="1" stop-color="#ed6514" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fffef4"/><stop offset=".57" stop-color="#fff3da"/><stop offset="1" stop-color="#fac67b"/>
     </linearGradient>
+    <linearGradient id="velvet">
+      <stop stop-color="#35345a"/><stop offset=".45" stop-color="#171736"/><stop offset="1" stop-color="#0a1126"/>
+    </linearGradient>
+    <linearGradient id="seam" x2="0" y2="1">
+      <stop stop-color="#fff5a6"/><stop offset=".52" stop-color="#ffb44a"/><stop offset="1" stop-color="#ff7f30" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="stop" markerUnits="userSpaceOnUse" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="3" refY="3">
+      <circle cx="3" cy="3" r="1.45" fill="#daedff"/>
+    </marker>
+    <marker id="first" markerUnits="userSpaceOnUse" viewBox="-12 -12 24 24" markerWidth="24" markerHeight="24" refX="0" refY="0">
+      <circle class="ember" r="11" fill="url(#fire)"/>
+      <use xlink:href="#star" fill="#ffdb86"/>
+      <circle fill="#fff9d8" r="1.75"/>
+    </marker>
     <clipPath id="frame"><rect width="1200" height="300" rx="14"/></clipPath>
     <path id="pine" d="M0 0 -4 11 -2 10 -7 19 -3 17 -10 29 -5 26 -13 41 -2 38 -2 45 2 45 2 38 12 41 5 26 10 29 3 17 7 19 2 10 4 11Z"/>
     <g id="grove">
@@ -30,11 +52,6 @@
       <use xlink:href="#pine" transform="translate(52 23) scale(.58)"/>
     </g>
     <path id="star" d="M0-7 1-1 6 0 1 1 0 7 -1 1 -6 0 -1-1Z"/>
-    <g id="stars">
-      <path d="M0 0h.1m42 31h.2m47-24h.1m19 48h.2m76-39h.1m-23 51h.1m72-40h.1m21-21h.2m54 44h.1m-21 48h.1m-81-14h.1m-136 19h.1m-46 3h.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-      <use xlink:href="#star" transform="translate(70 48) scale(.78)"/>
-      <use xlink:href="#star" transform="translate(267 58) scale(.42)"/>
-    </g>
     <g id="glimmer" stroke="currentColor" stroke-linecap="round">
       <path d="M-84 1H75M-30 4H29m-51 2H18m-30 3H37m-65 2H-4m-39 3H9m10 0h12m-42 4h32m-45 4H12m-37 4h13m6 2h32m-41 4H6m-48 3h25m9 2h38m-49 3h11m-17 5H8m-16 5h17m-4 4h22m-57 4h28m-13 6h24m-7 7h17m-42 3h13m-3 5h18" stroke-width="1.8"/>
       <path d="M-128 5h76m88 3h88m-205 6h30m84 8h50m-168 4h42m-81 10h62m18-6h17m91 10h29m-145 8h34m52-1h112m-244 10h49m31 9h-59m131-7h32m-44 14h69m-161 9h-76m94 5h60" opacity=".42"/>
@@ -44,21 +61,35 @@
     <path fill="url(#sky)" d="M0 0H1200V215H0Z"/>
     <ellipse fill="url(#night)" cx="202" cy="100" rx="236" ry="204"/>
     <ellipse fill="url(#morning)" cx="1007" cy="166" rx="320" ry="208"/>
-    <g fill="#ffecbf" color="#d9eaff">
-      <use xlink:href="#stars" x="18" y="13"/><use xlink:href="#stars" transform="translate(412 8) scale(-.73 .84)" opacity=".58"/>
-      <use xlink:href="#stars" transform="translate(1140 9) scale(-.92 .75)"/>
-      <use xlink:href="#stars" transform="translate(494 9) scale(.69 .39)" opacity=".41"/>
+    <ellipse fill="url(#aurora)" cx="450" cy="-8" rx="293" ry="196"/>
+    <ellipse fill="url(#aurora)" cx="818" cy="127" rx="229" ry="215"/>
+    <!-- Twelve sets in the Line 13 timetable. Each vertex is one destination. -->
+    <g id="routes" fill="none" stroke="#d9e4ff" stroke-width="1" stroke-opacity=".19"
+       marker-start="url(#first)" marker-mid="url(#stop)" marker-end="url(#stop)">
+      <polyline id="winter" points="26,29 38,16 58,21 73,18 88,32 111,29 132,42 152,34"/>
+      <polyline id="train" points="135,100 116,82 134,62 156,57 145,77 155,97 139,119"/>
+      <polyline id="night" points="244,34 263,17 288,29 308,26 329,38 361,14 387,23"/>
+      <polyline id="pass" points="305,93 283,86 268,64 311,76 335,58 355,66 386,53"/>
+      <polyline id="woods" points="382,117 355,106 348,82 370,93 404,87 415,111 407,138 432,152"/>
+      <polyline id="sea" points="445,52 425,69 404,52 431,43 448,23 465,27 479,15"/>
+      <polyline id="orbit" points="771,53 746,67 721,53 717,30 743,17 768,24 786,39"/>
+      <polyline id="shadow" points="790,98 769,109 764,133 789,143 813,123 842,131 857,118"/>
+      <polyline id="letters" points="865,54 853,77 829,88 798,73 815,54 839,66 859,92"/>
+      <polyline id="dawn" points="914,19 897,43 876,23 839,29 821,15 803,23 817,35"/>
+      <polyline id="fires" points="945,97 923,79 940,53 968,62 983,43 959,27 1027,16 1048,29 1067,19"/>
+      <polyline id="ride" points="1120,51 1104,67 1080,61 1068,47 1102,37 1118,18 1148,30 1174,16"/>
     </g>
     <!-- The same orbit carries both lights. -->
     <g fill="none" stroke="#f9da9b" stroke-width="1">
-      <path d="M-50 209Q304-54 600 32Q934-43 1260 223" opacity=".3"/>
+      <path d="M-50 209Q304-54 600 32Q934-43 1260 223" opacity=".19"/>
       <circle cx="202" cy="100" r="56" opacity=".55"/><circle cx="202" cy="100" r="68" opacity=".24"/>
       <circle cx="1007" cy="166" r="89" opacity=".58"/><circle cx="1007" cy="166" r="97" opacity=".3"/>
     </g>
     <circle cx="202" cy="100" r="34" fill="#e5f5fc"/>
-    <circle cx="1007" cy="166" r="55" fill="#ffe29c"/>
+    <circle cx="1007" cy="157" r="67" fill="#ffe29c"/>
     <path d="M898 137h94l-34 2h-41zm56 11h86l24 2h-98zm63-20h100l-25 3h-63z" fill="#fff2c1" opacity=".6"/>
     <path fill="url(#rock)" d="M0 136 51 97 104 158 158 141 195 160 222 143 248 152 291 109 324 151 338 145 391 184 428 168 474 199 517 185 580 207 652 192 681 197 738 176 765 190 819 155 835 161 883 112 898 134 919 132 964 165 1011 188 1087 139 1121 101 1133 117 1200 60V217H0Z"/>
+    <path fill="#6481a9" opacity=".33" d="M157 141 195 160 169 155 121 169ZM223 143 195 160 217 153 226 154ZM338 145 321 176 341 160 362 169ZM393 184 428 168 405 184 445 190ZM736 176 714 200 748 184ZM883 112 883 120 898 134Z"/>
     <path fill="#bad4eb" opacity=".6" d="M252 149 291 109 304 126 292 120 285 133 284 125 272 140 272 133Z"/>
     <path fill="#182b44" d="M0 120 94 164 143 174 185 194 244 186 274 157 314 173 329 168 361 187 422 185 497 212H0Z"/>
     <path fill="#3d2d43" d="M736 212 794 190 821 187 845 164 894 159 939 190 1006 204 1046 189 1111 118 1138 134 1200 102V214Z"/>
@@ -66,22 +97,27 @@
       <path d="M0 119 59 150 102 153 126 179 146 186 171 203 186 214H0ZM232 213 289 192 339 198 372 211 409 214Z"/>
       <use xlink:href="#grove" transform="translate(115 161) scale(.58)"/><use xlink:href="#grove" transform="translate(267 177) scale(.55)"/>
       <use xlink:href="#grove" transform="translate(314 186) scale(.37)"/>
-      <!-- Keep, lanterns and pennant -->
-      <path d="M36 164V123H33L42 103 51 123H48V134H62V99H57L70 65 83 99H78V117H90V109H87L96 87 105 109H102V148H108V138L114 126 120 138V170Z"/>
-      <path d="M70 73V48" stroke="#09182c" stroke-width="2"/>
-      <path fill="#ffbc66" d="M71 49Q81 42 94 51L85 51 89 56 71 55Z"/>
-      <path fill="#ffd384" d="M66 103h3v9h-3zm6 0h3v9h-3zm22 10h3v7h-3zm-55 14h3v6h-3zm48-4h3v7h-3zm-20 12h4v7h-4zm27 4h3v4h-3zm18 3h3v5h-3z"/>
+      <!-- Castle above the firs -->
+      <path d="M14 153V116H19V119H24V116H30V128H38V111H36L45 88 54 111H51V123H58V97H53L69 60 84 97H80V119H88V106H84L96 82 107 106H104V133H113V128H117V133H121V128H126V156H133V173L105 161Z"/>
+      <path fill="#30436c" d="M69 60 84 97H75ZM96 82 107 106H100ZM45 88 54 111H48Z"/>
+      <path fill="none" stroke="#9bb3df" stroke-width="1.2" d="M80 95V117M104 106V129M58 98H81M91 108H104M124 129V152M99 88 107 106"/>
+      <path d="M69 67V43M45 93V77M96 86V69" stroke="#09182c" stroke-width="2"/>
+      <path fill="#ffbc66" d="M70 44Q80 37 100 47L89 47 93 52 70 50ZM46 78 59 81 46 85ZM97 70 107 74 97 76Z"/>
+      <g class="ember" fill="url(#fire)"><circle cx="69" cy="107" r="14"/><circle cx="96" cy="119" r="9"/><circle cx="82" cy="146" r="16"/></g>
+      <path fill="#ffd384" d="M63 102h3v10h-3zm5 0h3v10h-3zm5 0h3v10h-3zm19 11h3v7h-3zm5 0h3v7h-3zM42 114h3v7h-3zm9 17h3v5h-3zm11-11h3v5h-3zm11 0h3v5h-3zm24 9h3v6h-3zm13 8h3v5h-3zm8 0h3v5h-3zM77 151V142Q78 136 82 134Q87 137 87 143V151Z"/>
+      <path fill="#202943" d="M74 153 89 151 109 157 148 179 101 157Z"/>
+      <path fill="none" stroke="#fed281" stroke-width="1.2" d="M80 151Q109 151 136 175"/>
     </g>
     <path fill="#211d30" d="M803 214 854 189 886 182 898 177 914 178 955 201 993 214ZM1027 214 1084 177 1100 170 1124 128 1141 120 1166 71 1200 49V214Z"/>
-    <path fill="none" stroke="#2c2336" stroke-width="2.1" stroke-linecap="round" d="M919 93q7-3 12 3 1-7 9-9m4-10q6-2 10 3 2-7 8-8m-5 27q4-1 8 2 1-5 6-6"/>
+    <path transform="translate(-44 22) scale(.99 1)" fill="none" stroke="#2c2336" stroke-width="2.1" stroke-linecap="round" d="M919 93q7-3 12 3 1-7 9-9m4-10q6-2 10 3 2-7 8-8m-5 27q4-1 8 2 1-5 6-6"/>
     <path fill="url(#water)" d="M0 213H1200V300H0Z"/>
     <ellipse fill="url(#morning)" cx="1007" cy="215" rx="203" ry="91" opacity=".38"/>
-    <use xlink:href="#glimmer" x="202" y="213" color="#b9e5fc" opacity=".79"/>
-    <use xlink:href="#glimmer" x="1007" y="213" color="#ffca76"/>
+    <use class="reflection" xlink:href="#glimmer" x="202" y="213" color="#b9e5fc" opacity=".79"/>
+    <use class="reflection" xlink:href="#glimmer" x="1007" y="213" color="#ffca76"/>
     <path fill="none" stroke="#7fb3c8" opacity=".44" d="M329 218H827M355 222h77m21 0h128m-78 3h217m26-2h132m-442 8h63m-88 7h120m39-5h94m-229 21h128m21-6h90m-59 10h149m-272 14h53"/>
     <g fill="#071122">
       <path d="M0 190 102 210 181 222 125 228 101 247 216 266 294 266 387 288 480 300H0ZM737 300 899 267 1067 257 1114 230 1032 218 1094 188 1131 177 1200 128V300Z"/>
-      <use xlink:href="#grove" transform="translate(-18 101) scale(2.5)"/><use xlink:href="#grove" transform="translate(95 179) scale(.93)"/>
+      <use xlink:href="#grove" transform="translate(-23 123) scale(2.17)"/><use xlink:href="#grove" transform="translate(84 165) scale(1.14)"/>
       <use xlink:href="#grove" transform="translate(1099 145) scale(1.4)"/><use xlink:href="#grove" transform="translate(1210 48) scale(-2.69 3.4)"/>
     </g>
     <!-- A boat between the two shores. -->
@@ -91,16 +127,64 @@
       <path d="M570 234h42m-28 4h36m-29 5h10" stroke="#091727" stroke-width="2"/>
       <circle cx="620" cy="221" r="2.5" fill="#ffce76"/>
     </g>
+    <!-- A traveller on the right bank. The staff meets the first stop of Signal fires. -->
+    <path fill="#071122" d="M821 298 858 279 924 269 893 259 917 245 967 242 999 232 1059 233 1109 207 1200 194V300Z"/>
+    <path fill="#29344e" d="M896 258 919 245 986 238 1008 240 935 250 960 253 926 252Z"/>
+    <path fill="#171f3b" d="M912 260 942 257 983 275 1040 264 1012 267 1039 255 1101 247 1000 282 990 281 932 293 968 277 948 273Z"/>
+    <path fill="#e99555" d="M897 257 916 244 981 239 926 246Z"/>
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <!-- Rowan staff -->
+      <path fill="none" stroke="#100f24" stroke-width="6" d="M957 246 949 156 950 130 945 120Q929 105 947 96Q964 90 958 109L951 101"/>
+      <path fill="none" stroke="url(#seam)" stroke-width="1.8" d="M945 112 944 119 948 131 947 147 954 241"/>
+      <path fill="#2c2041" d="M951 145Q945 122 955 113L965 104Q964 123 955 124Z"/>
+      <path fill="#ffcd66" d="M946 128 954 126V129L946 131ZM946 133 953 131V133L946 135Z"/>
+      <circle cx="945" cy="97" r="39" fill="url(#fire)" class="ember"/>
+      <path fill="#fff89c" d="M945 82 948 94 959 97 948 100 945 111 942 100 931 97 942 94Z"/>
+      <circle cx="945" cy="97" r="3" fill="#fffeef"/>
+      <!-- Wind off the water -->
+      <path d="M993 149Q1035 141 1054 163T1113 168Q1094 200 1055 186L1018 168 1027 184Z" fill="#7a363d"/>
+      <path d="M1020 154Q1041 153 1062 171T1101 176Q1082 194 1057 180Z" fill="#de8050"/>
+      <path fill="#090f25" d="M985 211 980 233Q965 237 965 243L997 241 1006 212 1018 233 1007 239H1039L1034 212Z"/>
+      <!-- The sleeve bends back to the hand. -->
+      <path fill="url(#velvet)" d="M1003 141Q989 138 980 155L965 171 958 160 946 160 943 170 953 173 951 189Q958 212 942 227 972 221 985 200L968 222 979 216Q965 232 955 233L987 230 993 238Q1011 227 1018 215L1015 237 1036 231Q1047 242 1087 232L1070 225Q1109 229 1129 209 1081 209 1067 178 1044 143 1013 140Z"/>
+      <path fill="#272442" d="M1015 151Q1045 166 1058 195T1098 224Q1061 228 1036 188L1048 217 1025 193Z"/>
+      <path fill="#494063" d="M993 154 985 162 986 174 973 196 995 176 980 220 996 196 988 218 1012 168Z"/>
+      <path fill="#12142e" d="M1017 142Q970 148 1010 182L1008 174Q1029 185 1051 177L1042 163Z"/>
+      <path fill="none" stroke="#975548" stroke-width="1.6" d="M988 159Q1003 190 1046 174M961 177Q964 205 950 219M1019 233Q1045 219 1083 226"/>
+      <path fill="none" stroke="url(#seam)" stroke-width="2" d="M1005 142 982 154 968 173 954 161 946 161 944 166M989 182Q985 208 963 229M954 178Q956 201 948 212"/>
+      <path d="M1028 157A7 7 0 1 0 1033 167A6 6 0 0 1 1028 157Z" fill="#e6a45c"/>
+      <circle cx="1033" cy="160" r="1.5" fill="#ffe490"/>
+      <!-- Hood, brim and crooked crown -->
+      <path fill="#10132a" d="M982 122 976 135 981 136 981 145 993 149 989 157Q1016 151 1031 155L1017 121Z"/>
+      <path fill="#695374" d="M983 132 976 166 987 155 992 142Z"/>
+      <path fill="#ffcf76" d="M978 140 973 165 979 156 977 157 981 140Z"/>
+      <path fill="#11142f" d="M950 122Q966 122 982 114L989 98 989 92 1015 72 1043 78 1052 95 1038 86 1024 90 1021 103 1028 107 1029 117Q1048 128 1064 120 1053 138 1011 133 974 137 950 122Z"/>
+      <path fill="#423258" d="M989 109 994 96 1017 76 1038 80 1019 81 1003 104 1012 96 1008 108Z"/>
+      <path fill="#9d5347" d="M983 111Q1003 106 1028 113L1030 119Q1009 112 981 117Z"/>
+      <path fill="#ffdc80" d="M994 109 1001 108 1000 115 993 116Z"/>
+      <path fill="none" stroke="url(#seam)" stroke-width="1.8" d="M953 121 981 114 988 99 988 92 1015 71 1044 77 1052 94M984 117Q1022 109 1044 125"/>
+    </g>
     <g text-anchor="middle">
       <g id="signature">
-        <path d="M502 32H582M618 32H698" stroke="#d9ae68" opacity=".67"/>
-        <use xlink:href="#star" fill="#ffdb91" transform="translate(600 32) scale(1.65)"/>
-        <text x="600" y="109" font-family="Georgia, Times, serif" font-weight="bold" font-size="79" letter-spacing="2" fill="#fff6e3">Ael</text>
+        <path d="M528 32H582M618 32H672" stroke="#d9ae68" opacity=".67"/>
+        <path fill="#ffdb91" d="M600 22 607 32 600 42 593 32ZM578 32 582 29 586 32 582 35ZM614 32 618 29 622 32 618 35Z"/>
+        <text x="600" y="109" font-family="Georgia, Times, serif" font-weight="bold" font-size="79" letter-spacing="2" fill="url(#gold)">Ael</text>
       </g>
       <text id="line" x="600" y="151" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="22" letter-spacing="3" fill="#e0eaf6">GAMES · TOOLS · FILM</text>
     </g>
   </g>
   <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .ember { animation: breathe 5s ease-in-out infinite alternate }
+      .reflection { animation: ripple 7s ease-in-out infinite alternate; transform-origin: center; transform-box: fill-box }
+      .reflection + .reflection { animation-delay: -3s }
+      #routes polyline { animation: trace 36s ease-in-out infinite }
+      #routes :nth-child(3n+2) { animation-delay: -12s }
+      #routes :nth-child(3n) { animation-delay: -24s }
+    }
+    @keyframes breathe { from { opacity: .6 } to { opacity: 1 } }
+    @keyframes ripple { to { transform: scale(.94,1.04); opacity: .63 } }
+    @keyframes trace { 0%, 18%, 100% { stroke-opacity: .17 } 9% { stroke-opacity: .44 } }
     @media (max-width: 550px) {
       #line { display: none }
       #signature { transform: translate(-240px, 6px) scale(1.4) }

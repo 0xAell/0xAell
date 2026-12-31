@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="156" viewBox="0 0 300 156">
+  <title>08 · Second shadows · 24:14</title>
+  <defs>
+    <radialGradient id="sky" cx="82%" cy="65%" r="88%">
+      <stop stop-color="#c59bea" stop-opacity=".4"/><stop offset=".42" stop-color="#283456"/>
+      <stop offset="1" stop-color="#0c1427"/>
+    </radialGradient>
+    <clipPath id="paper">
+      <path d="M10 1H290Q299 1 299 10V100A10 10 0 0 0 299 120V146Q299 155 290 155H10Q1 155 1 146V120A10 10 0 0 0 1 100V10Q1 1 10 1Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <rect width="300" height="156" fill="#0c1427"/>
+    <rect width="300" height="110" fill="url(#sky)"/>
+    <path fill="#0c1427" opacity=".7" d="M0 86 58 102 132 96 174 85 210 97 270 83 300 88V112H0Z"/>
+    <g fill="#c59bea" stroke="#c59bea" stroke-width="1.7" stroke-linejoin="round"
+       stroke-linecap="round" transform="translate(197 34)">
+      <path d="M4 34H26V53H4ZM43 48H64V65H43ZM3 8H68M9 9V34M22 9V34M47 8V48M59 8V48"/>
+      <path fill="#1b1731" stroke="none" d="M8 38H22V49H8ZM46 51H61V62H46Z"/>
+      <path fill="none" stroke="#ffc768" d="M15 42V46M53 54V59"/>
+    </g>
+    <polyline points="69.4,37.0 44.2,50.2 38.2,79.0 68.2,91.0 97.0,67.0 131.8,76.6 149.8,61.0" fill="none" stroke="#9eb3d1" stroke-width="1.25"/>
+    <circle cx="44.2" cy="50.2" r="2.4" fill="#eef8ff"/>
+    <circle cx="38.2" cy="79.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="68.2" cy="91.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="97.0" cy="67.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="131.8" cy="76.6" r="2.4" fill="#eef8ff"/>
+    <circle cx="149.8" cy="61.0" r="2.4" fill="#eef8ff"/>
+    <path transform="translate(69.4 37.0)" fill="#ffd480" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z"/>
+    <path d="M16 110H284" stroke="#d0b483" stroke-dasharray="3 5"/>
+    <g font-family="ui-monospace, monospace" font-size="15" fill="#ffdda2">
+      <text x="18" y="23" letter-spacing="2">LINE 13 · 08</text>
+      <text x="280" y="23" text-anchor="end">24:14</text>
+    </g>
+    <text x="18" y="141" font-family="Georgia, serif" font-size="23" fill="#fff4da">Second shadows</text>
+    <path d="M262 133H280M273 126 280 133 273 140" stroke="#ffda92" stroke-width="2" fill="none"/>
+  </g>
+</svg>

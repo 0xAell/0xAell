@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="156" viewBox="0 0 300 156">
+  <title>09 · Letters never sent · 27:11</title>
+  <defs>
+    <radialGradient id="sky" cx="82%" cy="65%" r="88%">
+      <stop stop-color="#efad99" stop-opacity=".4"/><stop offset=".42" stop-color="#283456"/>
+      <stop offset="1" stop-color="#0c1427"/>
+    </radialGradient>
+    <clipPath id="paper">
+      <path d="M10 1H290Q299 1 299 10V100A10 10 0 0 0 299 120V146Q299 155 290 155H10Q1 155 1 146V120A10 10 0 0 0 1 100V10Q1 1 10 1Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <rect width="300" height="156" fill="#0c1427"/>
+    <rect width="300" height="110" fill="url(#sky)"/>
+    <path fill="#0c1427" opacity=".7" d="M0 86 58 102 132 96 174 85 210 97 270 83 300 88V112H0Z"/>
+    <g fill="#efad99" stroke="#efad99" stroke-width="1.7" stroke-linejoin="round"
+       stroke-linecap="round" transform="translate(197 34)">
+      <path d="M-4 47H14L30 25 33 29 17 52H-4ZM77 47H61L47 27 43 31 57 52H77ZM10 34V69H14V34ZM60 34V69H64V34Z"/>
+      <path fill="none" d="M0 63H34M19 67H48M53 63H77M1 42 12 34 26 31M48 32 62 34 75 43"/>
+      <path d="M36 18Q30 10 24 12 30 9 36 15 42 8 48 11 40 11 36 18Z"/>
+    </g>
+    <polyline points="141.6,37.0 124.6,69.7 90.4,85.3 46.4,64.0 70.6,37.0 104.7,54.1 133.1,91.0" fill="none" stroke="#9eb3d1" stroke-width="1.25"/>
+    <circle cx="124.6" cy="69.7" r="2.4" fill="#eef8ff"/>
+    <circle cx="90.4" cy="85.3" r="2.4" fill="#eef8ff"/>
+    <circle cx="46.4" cy="64.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="70.6" cy="37.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="104.7" cy="54.1" r="2.4" fill="#eef8ff"/>
+    <circle cx="133.1" cy="91.0" r="2.4" fill="#eef8ff"/>
+    <path transform="translate(141.6 37.0)" fill="#ffd480" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z"/>
+    <path d="M16 110H284" stroke="#d0b483" stroke-dasharray="3 5"/>
+    <g font-family="ui-monospace, monospace" font-size="15" fill="#ffdda2">
+      <text x="18" y="23" letter-spacing="2">LINE 13 · 09</text>
+      <text x="280" y="23" text-anchor="end">27:11</text>
+    </g>
+    <text x="18" y="141" font-family="Georgia, serif" font-size="23" fill="#fff4da">Letters never sent</text>
+    <path d="M262 133H280M273 126 280 133 273 140" stroke="#ffda92" stroke-width="2" fill="none"/>
+  </g>
+</svg>

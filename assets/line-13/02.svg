@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="156" viewBox="0 0 300 156">
+  <title>02 · Last train home · 25:19</title>
+  <defs>
+    <radialGradient id="sky" cx="82%" cy="65%" r="88%">
+      <stop stop-color="#ffc06b" stop-opacity=".4"/><stop offset=".42" stop-color="#283456"/>
+      <stop offset="1" stop-color="#0c1427"/>
+    </radialGradient>
+    <clipPath id="paper">
+      <path d="M10 1H290Q299 1 299 10V100A10 10 0 0 0 299 120V146Q299 155 290 155H10Q1 155 1 146V120A10 10 0 0 0 1 100V10Q1 1 10 1Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <rect width="300" height="156" fill="#0c1427"/>
+    <rect width="300" height="110" fill="url(#sky)"/>
+    <path fill="#0c1427" opacity=".7" d="M0 86 58 102 132 96 174 85 210 97 270 83 300 88V112H0Z"/>
+    <g fill="#ffc06b" stroke="#ffc06b" stroke-width="1.7" stroke-linejoin="round"
+       stroke-linecap="round" transform="translate(197 34)">
+      <path d="M1 68H72M14 68V51H66V68M39 34V64H44V34Z"/>
+      <circle cx="41" cy="26" r="15"/>
+      <path fill="none" stroke="#101b35" stroke-width="3" d="M41 16V26L49 31M18 57H63M27 54V62M37 54V62M48 54V62M57 54V62"/>
+      <path d="M3 46H60L69 51H5Z"/>
+    </g>
+    <polyline points="93.1,74.5 76.6,58.8 92.3,41.4 111.4,37.0 101.8,54.4 110.5,71.8 96.6,91.0" fill="none" stroke="#9eb3d1" stroke-width="1.25"/>
+    <circle cx="76.6" cy="58.8" r="2.4" fill="#eef8ff"/>
+    <circle cx="92.3" cy="41.4" r="2.4" fill="#eef8ff"/>
+    <circle cx="111.4" cy="37.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="101.8" cy="54.4" r="2.4" fill="#eef8ff"/>
+    <circle cx="110.5" cy="71.8" r="2.4" fill="#eef8ff"/>
+    <circle cx="96.6" cy="91.0" r="2.4" fill="#eef8ff"/>
+    <path transform="translate(93.1 74.5)" fill="#ffd480" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z"/>
+    <path d="M16 110H284" stroke="#d0b483" stroke-dasharray="3 5"/>
+    <g font-family="ui-monospace, monospace" font-size="15" fill="#ffdda2">
+      <text x="18" y="23" letter-spacing="2">LINE 13 · 02</text>
+      <text x="280" y="23" text-anchor="end">25:19</text>
+    </g>
+    <text x="18" y="141" font-family="Georgia, serif" font-size="23" fill="#fff4da">Last train home</text>
+    <path d="M262 133H280M273 126 280 133 273 140" stroke="#ffda92" stroke-width="2" fill="none"/>
+  </g>
+</svg>

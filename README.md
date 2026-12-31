@@ -1,12 +1,16 @@
 <p align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Ael · Games, tools and film. A moonlit keep and a sunrise over the lake.">
+  <a href="NIGHT.md"><img src="assets/profile-header.svg" width="100%" alt="Ael. Explore the night timetable. A wizard points to one of twelve constellations over a lake."></a>
+</p>
+
+<p align="center">
+  <a href="PROJECTS.md">Projects</a> · <a href="PROJECTS.md#engineering-notes">Code&nbsp;notes</a> · <a href="NIGHT.md">Night&nbsp;rides</a>
 </p>
 
 <h3 align="center">Waypoint &nbsp; <sub>TypeScript · Three.js</sub></h3>
 
 <p align="center">
-  I turned 89 songs into a night bus route. Pick a track to choose your destination.<br>
-  <a href="https://0xaell.github.io/Waypoint/">Play</a> · <a href="https://github.com/0xAell/Waypoint">Source</a> · <a href="https://github.com/0xAell/Waypoint#watch-the-films">Films</a> · <a href="TIMING.md">Timing&nbsp;notes</a>
+  I turned 89 songs into a night bus route. Pick your stop at the jukebox.<br>
+  <a href="https://0xaell.github.io/Waypoint/">Play</a> · <a href="https://github.com/0xAell/Waypoint">Source</a> · <a href="https://github.com/0xAell/Waypoint#watch-the-films">Films</a> · <a href="TIMING.md">Who&nbsp;keeps&nbsp;time?</a>
 </p>
 
 <p align="center">
@@ -19,7 +23,7 @@
 
 <p align="center">
   In this multiplayer game on Farcaster, your workers kept farming after you signed off.<br>
-  <a href="https://github.com/0xAell/Warpkeep-Live">Archive</a> · <a href="https://github.com/0xAell/Warpkeep-Live#returning-to-the-same-keep">How&nbsp;persistence&nbsp;worked</a>
+  <a href="https://github.com/0xAell/Warpkeep-Live">Archive</a> · <a href="https://github.com/0xAell/Warpkeep-Live#returning-to-the-same-keep">How&nbsp;it&nbsp;worked</a> · <a href="https://github.com/0xAell/Warpkeep-Assets">Artwork</a>
 </p>
 
 <p align="center">
@@ -31,8 +35,8 @@
 <h3 align="center">Aeternum &nbsp; <sub>Lua · Python</sub></h3>
 
 <p align="center">
-  A WoW Forever add-on with boss tactics and loot for your class across 71 dungeon floors.<br>
-  <a href="https://github.com/0xAell/Aeternum/releases/latest">Download</a> · <a href="https://github.com/0xAell/Aeternum">Source</a> · <a href="COUNTING.md">Loot&nbsp;audit</a>
+  My WoW Forever add-on puts boss tactics and loot for your class on the map.<br>
+  <a href="https://github.com/0xAell/Aeternum/releases/latest">Download</a> · <a href="https://github.com/0xAell/Aeternum">Source</a> · <a href="COUNTING.md">Counting&nbsp;drops</a>
 </p>
 
 <p align="center">
@@ -43,15 +47,11 @@
 <h3 align="center">More games</h3>
 
 <p align="center">
-  <a href="https://github.com/0xAell/Ashen-Hallow">Ashen&nbsp;Hallow</a> · <a href="https://github.com/0xAell/Tervain">Tervain</a> · <a href="https://github.com/0xAell/Ante-Motum">Ante&nbsp;Motum</a>
-</p>
-
-<p align="center">
   <a href="https://0xaell.github.io/Ashen-Hallow/"><img src="assets/ashen-hallow/title.jpg" width="30.5%" alt="Play Ashen Hallow. A crowned knight faces a crimson eclipse."></a>
   <a href="https://0xaell.github.io/Tervain/v0.0.1190/"><img src="assets/tervain/westbank-golden-dusk.jpg" width="32.1%" alt="Play The Witness Roads in Tervain. Dusk settles over the riverside village of Westbank."></a>
   <a href="https://github.com/0xAell/Ante-Motum"><img src="assets/ante-motum/clock-in.jpg" width="33.9%" alt="The Crimson Sentinel waits in Reception at the Office of Hours in Ante Motum."></a>
 </p>
 
 <p align="center">
-  <a href="PROJECTS.md">All&nbsp;projects</a> · <a href="PROJECTS.md#tools">Tools</a> · <a href="PROJECTS.md#experiments">Experiments</a>
+  <a href="https://github.com/0xAell/Ashen-Hallow">Ashen&nbsp;Hallow</a> · <a href="https://github.com/0xAell/Tervain">Tervain</a> · <a href="https://github.com/0xAell/Ante-Motum">Ante&nbsp;Motum</a>
 </p>

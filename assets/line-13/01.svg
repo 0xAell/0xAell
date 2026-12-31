@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="156" viewBox="0 0 300 156">
+  <title>01 · By winter light · 25:37</title>
+  <defs>
+    <radialGradient id="sky" cx="82%" cy="65%" r="88%">
+      <stop stop-color="#89c4e5" stop-opacity=".4"/><stop offset=".42" stop-color="#283456"/>
+      <stop offset="1" stop-color="#0c1427"/>
+    </radialGradient>
+    <clipPath id="paper">
+      <path d="M10 1H290Q299 1 299 10V100A10 10 0 0 0 299 120V146Q299 155 290 155H10Q1 155 1 146V120A10 10 0 0 0 1 100V10Q1 1 10 1Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <rect width="300" height="156" fill="#0c1427"/>
+    <rect width="300" height="110" fill="url(#sky)"/>
+    <path fill="#0c1427" opacity=".7" d="M0 86 58 102 132 96 174 85 210 97 270 83 300 88V112H0Z"/>
+    <g fill="#89c4e5" stroke="#89c4e5" stroke-width="1.7" stroke-linejoin="round"
+       stroke-linecap="round" transform="translate(197 34)">
+      <path d="M23 72Q42 58 33 32M33 36 23 20M32 35 16 36M34 34 49 20M33 32V13M33 34 50 37"/>
+      <g fill="none"><circle cx="33" cy="32" r="18" stroke-dasharray="1 3"/>
+        <circle cx="33" cy="32" r="14" stroke-dasharray="2 2"/>
+        <path d="M25 65 14 51M30 63 47 54M53 22 61 12M56 8 61 12 66 11"/>
+      </g>
+    </g>
+    <polyline points="27.0,64.0 39.8,50.2 61.0,55.5 77.0,52.3 92.9,67.2 117.4,64.0 139.7,77.8 161.0,69.3" fill="none" stroke="#9eb3d1" stroke-width="1.25"/>
+    <circle cx="39.8" cy="50.2" r="2.4" fill="#eef8ff"/>
+    <circle cx="61.0" cy="55.5" r="2.4" fill="#eef8ff"/>
+    <circle cx="77.0" cy="52.3" r="2.4" fill="#eef8ff"/>
+    <circle cx="92.9" cy="67.2" r="2.4" fill="#eef8ff"/>
+    <circle cx="117.4" cy="64.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="139.7" cy="77.8" r="2.4" fill="#eef8ff"/>
+    <circle cx="161.0" cy="69.3" r="2.4" fill="#eef8ff"/>
+    <path transform="translate(27.0 64.0)" fill="#ffd480" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z"/>
+    <path d="M16 110H284" stroke="#d0b483" stroke-dasharray="3 5"/>
+    <g font-family="ui-monospace, monospace" font-size="15" fill="#ffdda2">
+      <text x="18" y="23" letter-spacing="2">LINE 13 · 01</text>
+      <text x="280" y="23" text-anchor="end">25:37</text>
+    </g>
+    <text x="18" y="141" font-family="Georgia, serif" font-size="23" fill="#fff4da">By winter light</text>
+    <path d="M262 133H280M273 126 280 133 273 140" stroke="#ffda92" stroke-width="2" fill="none"/>
+  </g>
+</svg>

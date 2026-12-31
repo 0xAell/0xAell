@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="156" viewBox="0 0 300 156">
+  <title>10 · Windows at dawn · 23:12</title>
+  <defs>
+    <radialGradient id="sky" cx="82%" cy="65%" r="88%">
+      <stop stop-color="#ffc885" stop-opacity=".4"/><stop offset=".42" stop-color="#283456"/>
+      <stop offset="1" stop-color="#0c1427"/>
+    </radialGradient>
+    <clipPath id="paper">
+      <path d="M10 1H290Q299 1 299 10V100A10 10 0 0 0 299 120V146Q299 155 290 155H10Q1 155 1 146V120A10 10 0 0 0 1 100V10Q1 1 10 1Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <rect width="300" height="156" fill="#0c1427"/>
+    <rect width="300" height="110" fill="url(#sky)"/>
+    <path fill="#0c1427" opacity=".7" d="M0 86 58 102 132 96 174 85 210 97 270 83 300 88V112H0Z"/>
+    <g fill="#ffc885" stroke="#ffc885" stroke-width="1.7" stroke-linejoin="round"
+       stroke-linecap="round" transform="translate(197 34)">
+      <path d="M5 52 18 60H52L68 48 38 52 16 45 29 57Z"/>
+      <path fill="none" d="M10 63H31M40 64H57M26 68H48M34 43V30H42V45Z"/>
+      <path fill="#fff6b5" d="M39 7Q22 25 38 27 46 26 42 18 38 15 39 7Z"/>
+    </g>
+    <polyline points="161.0,51.9 140.5,80.9 115.1,56.8 70.5,64.0 48.7,47.1 27.0,56.8 43.9,71.2" fill="none" stroke="#9eb3d1" stroke-width="1.25"/>
+    <circle cx="140.5" cy="80.9" r="2.4" fill="#eef8ff"/>
+    <circle cx="115.1" cy="56.8" r="2.4" fill="#eef8ff"/>
+    <circle cx="70.5" cy="64.0" r="2.4" fill="#eef8ff"/>
+    <circle cx="48.7" cy="47.1" r="2.4" fill="#eef8ff"/>
+    <circle cx="27.0" cy="56.8" r="2.4" fill="#eef8ff"/>
+    <circle cx="43.9" cy="71.2" r="2.4" fill="#eef8ff"/>
+    <path transform="translate(161.0 51.9)" fill="#ffd480" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z"/>
+    <path d="M16 110H284" stroke="#d0b483" stroke-dasharray="3 5"/>
+    <g font-family="ui-monospace, monospace" font-size="15" fill="#ffdda2">
+      <text x="18" y="23" letter-spacing="2">LINE 13 · 10</text>
+      <text x="280" y="23" text-anchor="end">23:12</text>
+    </g>
+    <text x="18" y="141" font-family="Georgia, serif" font-size="23" fill="#fff4da">Windows at dawn</text>
+    <path d="M262 133H280M273 126 280 133 273 140" stroke="#ffda92" stroke-width="2" fill="none"/>
+  </g>
+</svg>
