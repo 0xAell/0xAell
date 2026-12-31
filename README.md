@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Ael · 0xAell. A moonlit keep and a sunrise over the lake.">
+  <img src="assets/profile-header.svg" width="100%" alt="Ael · Games, tools and film. A moonlit keep and a sunrise over the lake.">
 </p>
 
+<h3 align="center">Waypoint &nbsp; <sub>TypeScript · Three.js</sub></h3>
+
 <p align="center">
-  <strong><a href="https://github.com/0xAell/Waypoint">Waypoint</a></strong> · <a href="https://0xaell.github.io/Waypoint/">Play</a> · <a href="https://github.com/0xAell/Waypoint#watch-the-films">Lyric&nbsp;films</a><br>
-  I turned a playlist into a night bus route. Every&nbsp;stop&nbsp;is&nbsp;a&nbsp;song.
+  I turned 89 songs into a night bus route. Pick a track to choose your destination.<br>
+  <a href="https://0xaell.github.io/Waypoint/">Play</a> · <a href="https://github.com/0xAell/Waypoint">Source</a> · <a href="https://github.com/0xAell/Waypoint#watch-the-films">Films</a> · <a href="TIMING.md">Timing&nbsp;notes</a>
 </p>
 
 <p align="center">
@@ -13,9 +15,11 @@
   <a href="https://www.youtube.com/watch?v=_qtK3dAkF6c"><img src="assets/waypoint/sun-will-be-born-folio.gif" width="28.1%" alt="Watch The Sun Will Be Born by Green Apelsin. Wings unfold in gold ink."></a>
 </p>
 
+<h3 align="center">Warpkeep &nbsp; <sub>SpacetimeDB</sub></h3>
+
 <p align="center">
-  <strong><a href="https://github.com/0xAell/Warpkeep-Live">Warpkeep</a></strong> · <a href="https://github.com/0xAell/Warpkeep-Live#the-alpha">Archive</a> · <a href="https://github.com/0xAell/Warpkeep-Live#returning-to-the-same-keep">How&nbsp;it&nbsp;worked</a><br>
-  A multiplayer strategy game on Farcaster. Your workers harvested wheat&nbsp;between&nbsp;visits.
+  In this multiplayer game on Farcaster, your workers kept farming after you signed off.<br>
+  <a href="https://github.com/0xAell/Warpkeep-Live">Archive</a> · <a href="https://github.com/0xAell/Warpkeep-Live#returning-to-the-same-keep">How&nbsp;persistence&nbsp;worked</a>
 </p>
 
 <p align="center">
@@ -24,15 +28,19 @@
   <a href="https://github.com/0xAell/Warpkeep-Assets#warpkeep-assets"><img src="https://raw.githubusercontent.com/0xAell/Warpkeep-Live/2c12542667df67dbe421b911959304f605b1d64a/images/realm/hegemony-wheat-farm-record.webp" width="25.5%" alt="Explore the Warpkeep artwork. A windmill with a teal roof stands beside a wheat field."></a>
 </p>
 
+<h3 align="center">Aeternum &nbsp; <sub>Lua · Python</sub></h3>
+
 <p align="center">
-  <strong><a href="https://github.com/0xAell/Aeternum">Aeternum</a></strong> · <a href="https://github.com/0xAell/Aeternum/releases/latest">Download&nbsp;for&nbsp;WoW&nbsp;Forever</a><br>
-  Hover over a skull on the map to see tactics and loot for&nbsp;your&nbsp;class.
+  A WoW Forever add-on with boss tactics and loot for your class across 71 dungeon floors.<br>
+  <a href="https://github.com/0xAell/Aeternum/releases/latest">Download</a> · <a href="https://github.com/0xAell/Aeternum">Source</a> · <a href="COUNTING.md">Loot&nbsp;audit</a>
 </p>
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/0xAell/Aeternum/8b659c9cea57a59f0782b6d26e37e0574c10abd6/docs/screenshots/world-entrances.webp"><img src="https://raw.githubusercontent.com/0xAell/Aeternum/8b659c9cea57a59f0782b6d26e37e0574c10abd6/docs/screenshots/world-entrances.webp" width="41.3%" alt="Enlarge the map of dungeon entrances in WoW Forever, with Wailing Caverns selected."></a>
   <a href="https://raw.githubusercontent.com/0xAell/Aeternum/8b659c9cea57a59f0782b6d26e37e0574c10abd6/docs/screenshots/forever-boss-guide.webp"><img src="https://raw.githubusercontent.com/0xAell/Aeternum/8b659c9cea57a59f0782b6d26e37e0574c10abd6/docs/screenshots/forever-boss-guide.webp" width="56%" alt="Enlarge the Hall of Thanes boss guide with tips for a Shaman and usable loot."></a>
 </p>
+
+<h3 align="center">More games</h3>
 
 <p align="center">
   <a href="https://github.com/0xAell/Ashen-Hallow">Ashen&nbsp;Hallow</a> · <a href="https://github.com/0xAell/Tervain">Tervain</a> · <a href="https://github.com/0xAell/Ante-Motum">Ante&nbsp;Motum</a>
@@ -45,5 +53,5 @@
 </p>
 
 <p align="center">
-  <a href="PROJECTS.md">All&nbsp;projects</a> · <a href="COUNTING.md">Loot&nbsp;notes</a> · <a href="TIMING.md">On&nbsp;timing</a>
+  <a href="PROJECTS.md">All&nbsp;projects</a> · <a href="PROJECTS.md#tools">Tools</a> · <a href="PROJECTS.md#experiments">Experiments</a>
 </p>

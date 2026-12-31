@@ -2,17 +2,26 @@
 
 [← Ael’s profile](https://github.com/0xAell) · [Games](#games) · [Tervain editions](#tervain) · [Films](#films) · [Tools](#tools) · [Experiments](#experiments) · [Archive](#archive) · [Credits and reuse](#credits-and-reuse)
 
-[**What counts as a drop?**](COUNTING.md) follows one item from the source records to a dungeon map. [**Who keeps time?**](TIMING.md) follows one design question through a lyric film and four games.
+## Engineering notes
+
+- [Returning to the same keep](https://github.com/0xAell/Warpkeep-Live#returning-to-the-same-keep) · Cloudflare Workers verified the player’s identity. SpacetimeDB checked each worker assignment.
+- [What counts as a drop?](COUNTING.md) · I used Python to separate confirmed drops from party rolls before importing the results into Lua.
+- [Who keeps time?](TIMING.md) · A singer holds a note. A player skips a battle. Which clock should the software follow?
+- [The bend in the aisle](https://github.com/0xAell/Waypoint/blob/main/game/docs/bend.md) · A curve in a bus aisle leads into a town. The camera follows the player all the way through.
 
 ## Games
 
 ### [Waypoint](https://github.com/0xAell/Waypoint) · Browser game
 
-Drive Line 13, take a window seat or explore the town beyond the last row of seats. [Play online](https://0xaell.github.io/Waypoint/) · [Choose a journey](https://0xaell.github.io/Waypoint/#trips) · [Read the workshop notes](https://github.com/0xAell/Waypoint/blob/main/game/README.md)
+Drive Line 13, take a window seat or explore the town beyond the last row of seats.
+
+[Play online](https://0xaell.github.io/Waypoint/) · [How the jukebox works](https://github.com/0xAell/Waypoint#songs-between-stops) · [Build the game](https://github.com/0xAell/Waypoint/blob/main/game/README.md)
 
 ### [Brackenwake](https://github.com/0xAell/Brackenwake) · Offline colony simulation
 
-Three settlers, six meals and a boat that passes in the night. Keep the camp fed and light a beacon. [Start a colony](https://github.com/0xAell/Brackenwake#play) · [Read the simulation](https://github.com/0xAell/Brackenwake/blob/main/src/sim.js) · [Follow the first week](https://github.com/0xAell/Brackenwake/blob/main/tests/marooned.test.mjs)
+Three settlers, six meals and a boat that passes in the night. Keep the camp fed and light a beacon.
+
+[Start a colony](https://github.com/0xAell/Brackenwake#play) · [Read the simulation](https://github.com/0xAell/Brackenwake/blob/main/src/sim.js) · [Follow the first week](https://github.com/0xAell/Brackenwake/blob/main/tests/marooned.test.mjs)
 
 ### [Ashen Hallow](https://github.com/0xAell/Ashen-Hallow) · Browser and offline
 
@@ -28,7 +37,7 @@ Stop moving to freeze your room at the Office of Hours. Each player controls the
 
 ## Tervain
 
-Each link opens a different RPG prototype in your browser. Start with **The Tidebound** to carry a charter across six shores. You can also explore earlier approaches to travel and trade.
+Explore [seven playable editions](https://0xaell.github.io/Tervain/showcase/#editions) of the same fantasy world. Start with **The Tidebound** to carry a charter across six shores, or try the earlier experiments in travel and trade.
 
 <p align="center">
   <a href="https://0xaell.github.io/Tervain/v0.0.1191/"><img src="assets/tervain/sundered-accord-chart.jpg" width="50.3%" alt="Open The Sundered Accord, a voyage across six realms."></a>
@@ -66,7 +75,7 @@ A translation lights up as its matching words are sung. You can follow the origi
 
 ## Tools
 
-- **[Aeternum](https://github.com/0xAell/Aeternum)** adds dungeon maps, character-specific boss tactics and trainer locations to *World of Warcraft: Forever*. [Download the Lua addon](https://github.com/0xAell/Aeternum/releases/latest) · [View a dungeon guide](assets/aeternum/forever-boss-guide.jpg) · [How boss positions are checked against combat logs](https://github.com/0xAell/Aeternum/blob/main/DATA_SOURCES.md#floor-art-and-boss-locations)
+- **[Aeternum](https://github.com/0xAell/Aeternum)** adds dungeon maps, character-specific boss tactics and trainer locations to *World of Warcraft: Forever*. [Download the add-on](https://github.com/0xAell/Aeternum/releases/latest) · [View a dungeon guide](assets/aeternum/forever-boss-guide.jpg) · [How boss positions are checked against combat logs](https://github.com/0xAell/Aeternum/blob/main/DATA_SOURCES.md#floor-art-and-boss-locations)
 - **[Silver](https://github.com/0xAell/Silver)** builds charts from saved datasets. [Explore SLV/USDC candles](https://0xaell.github.io/Silver-terminal/) · [View weekly silver prices since 1999](https://0xaell.github.io/Silver-terminal/workbench/) · [Published files](https://github.com/0xAell/Silver-terminal)
 - **[PuppySwap](https://github.com/0xAell/PuppySwap)** is a DogeOS Chikyū testnet exchange with swaps, liquidity pools and voting. [Preview the interface](https://0xaell.github.io/PuppySwap/) · [Read the architecture notes](https://github.com/0xAell/PuppySwap/blob/main/docs/architecture.md)
 
@@ -82,7 +91,7 @@ A translation lights up as its matching words are sung. You can follow the origi
 
 ## Archive
 
-- **[Warpkeep](https://github.com/0xAell/Warpkeep-Live)** was a persistent multiplayer strategy game built as a Farcaster Mini App. Development has halted. The [frontend archive](https://github.com/0xAell/Warpkeep-Live) and [game assets](https://github.com/0xAell/Warpkeep-Assets) are public.
+- **[Warpkeep](https://github.com/0xAell/Warpkeep-Live)** was a persistent multiplayer strategy game built as a Farcaster Mini App. The project is archived. [View the alpha](https://github.com/0xAell/Warpkeep-Live#the-alpha) · [Browse the artwork](https://github.com/0xAell/Warpkeep-Assets)
 - **[Allthing](https://github.com/0xAell/Allthing)** was a Farcaster client built with Rust and Leptos. The [hosted service has closed](https://github.com/0xAell/Allthing/blob/main/docs/WIND-DOWN.md).
 
 ## Credits and reuse
@@ -92,10 +101,10 @@ The project notes explain which permissions apply to code, artwork, data and aud
 | Project | Code, assets and credits |
 | --- | --- |
 | [Brackenwake](https://github.com/0xAell/Brackenwake#reference-and-art) | The reference notes describe the original game art, generated sprites and simulation study. |
-| [Waypoint](https://github.com/0xAell/Waypoint#credits-and-rights) | MIT covers the catalog tooling. Each film credits its artists. |
+| [Waypoint](https://github.com/0xAell/Waypoint#credits-and-rights) | The [MIT license](https://github.com/0xAell/Waypoint/blob/main/LICENSE) covers the code. Music, lyrics, translations, recordings, videos and artwork have separate rights. |
 | [Ashen Hallow](https://github.com/0xAell/Ashen-Hallow#credits) | The project uses the Unlicense. Cinzel and Figtree have separate font licenses. |
 | [Tervain](https://github.com/0xAell/Tervain/blob/main/LICENSE-SCOPE.md) | PolyForm Noncommercial 1.0.0 covers eligible code. Media, dependencies and research materials have separate terms. |
-| [Aeternum](https://github.com/0xAell/Aeternum/blob/main/LICENSE) | GPLv3 covers the addon. The [data sources](https://github.com/0xAell/Aeternum/blob/main/DATA_SOURCES.md) identify the map and encounter records. |
+| [Aeternum](https://github.com/0xAell/Aeternum/blob/main/LICENSE) | GPLv3 covers the add-on. The [data sources](https://github.com/0xAell/Aeternum/blob/main/DATA_SOURCES.md) identify the map and encounter records. |
 | [Ante Motum](https://github.com/0xAell/Ante-Motum/blob/main/docs/credits.md) | The owners reserve the original work. The credits identify the model, audio and third-party materials. |
 
 ### Read the Tervain source locally
