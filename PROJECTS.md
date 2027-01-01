@@ -52,7 +52,7 @@ Explore [seven playable editions](https://0xaell.github.io/Tervain/showcase/#edi
 | [The Witness Roads](https://0xaell.github.io/Tervain/v0.0.1190/)<br>`0.0.1190` | Help the carters repair a washed-out bridge and investigate a dispute over water. |
 | [The Wandering Isle](https://0xaell.github.io/Tervain/v0.0.1189/)<br>`0.0.1189` | Sail on the back of a giant turtle. Ring a bell to reveal the reefs. |
 | [Rillbank Commons](https://0xaell.github.io/Tervain/v0.0.1190/solo.html)<br>`0.0.1188` | Find Elin, take a commission and start building a caravan. |
-| [The Grey Strand](https://0xaell.github.io/Tervain/v0.0.1150/)<br>`0.0.1150` | Fight your way from the wreck to the grain road in real time. |
+| [The Grey Strand](https://0xaell.github.io/Tervain/v0.0.1150/)<br>`0.0.1150` | Fight from the wreck to the grain road in this real-time take on Bellwether Vale. |
 | [Bellwether Vale](https://0xaell.github.io/Tervain/)<br>`0.0.1146` | Explore the original isometric valley and follow the villagers’ routines. |
 
 [Source](https://github.com/0xAell/Tervain) · [Engineering case study](https://github.com/0xAell/Tervain/blob/main/docs/production/case-study.md) · [Search the version history](https://0xaell.github.io/Tervain/history/) · [Preview builds](https://github.com/0xAell/tervain-preview)
@@ -77,18 +77,18 @@ The translated words light up as the singer reaches them. You can follow the ori
 ## Tools
 
 - **[Aeternum](https://github.com/0xAell/Aeternum)** adds dungeon maps, character-specific boss tactics and trainer locations to *World of Warcraft: Forever*. [Download the add-on](https://github.com/0xAell/Aeternum/releases/latest) · [View a dungeon guide](assets/aeternum/forever-boss-guide.jpg) · [How boss positions are checked against combat logs](https://github.com/0xAell/Aeternum/blob/main/DATA_SOURCES.md#floor-art-and-boss-locations)
-- **[Silver](https://github.com/0xAell/Silver)** builds charts from saved datasets. [Explore SLV/USDC candles](https://0xaell.github.io/Silver-terminal/) · [View weekly silver prices since 1999](https://0xaell.github.io/Silver-terminal/workbench/) · [Published files](https://github.com/0xAell/Silver-terminal)
+- **[Silver](https://github.com/0xAell/Silver)** keeps two markets separate. [Why is the 50-week average missing?](https://github.com/0xAell/Silver#why-two-charts) · [Explore SLV/USDC candles](https://0xaell.github.io/Silver-terminal/) · [View weekly silver prices since 1999](https://0xaell.github.io/Silver-terminal/workbench/?scale=log&ind=ema20,ema50) · [Published files](https://github.com/0xAell/Silver-terminal)
 - **[PuppySwap](https://github.com/0xAell/PuppySwap)** is a DogeOS Chikyū testnet exchange with swaps, liquidity pools and voting. [Preview the interface](https://0xaell.github.io/PuppySwap/) · [Read the architecture notes](https://github.com/0xAell/PuppySwap/blob/main/docs/architecture.md)
 
 ## Experiments
 
-- [Agent Replay Lab](https://github.com/0xAell/agent-replay-lab) · Compare rescue strategies and replay the decisions that shaped each outcome.
-- [Ashen Hallow’s first prototype](https://github.com/0xAell/Mechabellum-prototype) · See how the formation and upgrade rules started.
-- [Clawgwarts](https://github.com/0xAell/Clawgwarts) · Follow simulated characters between houses and workstations in a school built with Phaser.
-- [Pilar](https://github.com/0xAell/Pilar) · Build a home plot in a shared pixel-art world.
-- [Overlap](https://github.com/0xAell/Overlap) · Find collaborators on Farcaster and see why each match came up.
-- [Hypercast](https://github.com/0xAell/Hypercast) · Browse Farcaster posts collected through Hypersnap.
-- [Project1](https://github.com/0xAell/Project1) · Read an early set of study notes alongside a snapshot of the SpacetimeDB documentation.
+- [Agent Replay Lab](https://github.com/0xAell/agent-replay-lab) · [Take the helm on the third tide](https://0xaell.github.io/agent-replay-lab/?trace=28&path=01&rule=last-drop#experiment). Can you bring everyone home and keep the light on?
+- [Ashen Hallow’s first prototype](https://github.com/0xAell/Mechabellum-prototype) · An archer is in range but needs 600 ms to shoot. [Should it take another step?](https://github.com/0xAell/Mechabellum-prototype#one-square-too-far)
+- [Clawgwarts](https://github.com/0xAell/Clawgwarts) · A [school timetable](https://github.com/0xAell/Clawgwarts#how-the-campus-works) guides the students in a Phaser simulation.
+- [Pilar](https://github.com/0xAell/Pilar) · [Follow one tile](https://github.com/0xAell/Pilar#follow-one-move) from the browser to a shared plot of land.
+- [Overlap](https://github.com/0xAell/Overlap) · See [how a shared interest can outweigh a higher Neynar score](https://github.com/0xAell/Overlap#how-a-match-is-scored) on Farcaster.
+- [Hypercast](https://github.com/0xAell/Hypercast) · Follow a Farcaster feed [from an event ID to a page token](https://github.com/0xAell/Hypercast#try-the-parser-first).
+- [Project1](https://github.com/0xAell/Project1) · Read the [SpacetimeDB study notes](https://github.com/0xAell/Project1#reading-path) that lead from a worker assignment to a client update.
 
 ## Archive
 
