@@ -1,9 +1,9 @@
 # Maintaining Ael's GitHub profile
 
-This repository presents Ael's work. `README.md` is the public profile, not a
-release ledger or a substitute for individual project documentation.
+Keep the GitHub profile focused on pinned repositories. The optional gallery
+lives in `SHOWCASE.md`. Leave the root `README.md` absent unless requested.
 
-- Keep the landing page brief and focused on the projects. Keep personal
+- Keep the gallery brief and focused on the projects. Keep personal
   timelines and application materials out of the public profile.
 - Follow the owner's current request. Verify project descriptions against their
   repositories before adding claims.
@@ -27,5 +27,5 @@ release ledger or a substitute for individual project documentation.
   Preserve unrelated edits and private data. If publication fails, retain the
   work, record the exact failure, and retry when it clears. Do not recreate a
   merged or deleted branch or redirect unfinished work into main automatically.
-  Keep metadata and README wording consistent; Git synchronization alone does
+  Keep metadata and gallery wording consistent; Git synchronization alone does
   not update profile settings.
